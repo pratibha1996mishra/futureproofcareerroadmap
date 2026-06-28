@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Pratibha Mishra — Future-Proof Career Roadmap 2026–2035</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+:root{
+  --bg:#09090f;--bg2:#0f0f1a;--bg3:#14141f;--card:#161624;--card2:#1c1c2e;
+  --border:#2a2a42;--border2:#3a3a5c;
+  --accent:#6c63ff;--accent2:#4ecdc4;--accent3:#ff6b9d;--accent4:#ffd166;
+  --text:#f0f0ff;--text2:#a0a0c0;--text3:#606080;
+  --green:#22c55e;--orange:#f97316;--red:#ef4444;--blue:#3b82f6;
+  --radius:16px;--radius-sm:10px;
+  --glow:0 0 30px rgba(108,99,255,0.15);
+  --glow2:0 0 40px rgba(78,205,196,0.1);
+}
+[data-theme="light"]{
+  --bg:#f0f0fa;--bg2:#e8e8f5;--bg3:#fafafe;--card:#ffffff;--card2:#f5f5ff;
+  --border:#d0d0e8;--border2:#b0b0d0;
+  --text:#0a0a1a;--text2:#404060;--text3:#808098;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.6;overflow-x:hidden;}
+
+/* SCROLLBAR */
+::-webkit-scrollbar{width:6px;}
+::-webkit-scrollbar-track{background:var(--bg);}
+::-webkit-scrollbar-thumb{background:var(--accent);border-radius:3px;}
+
+/* TOP NAV */
+#topnav{position:fixed;top:0;left:0;right:0;z-index:1000;background:rgba(9,9,15,0.85);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;height:56px;gap:1rem;}
+[data-theme="light"] #topnav{background:rgba(240,240,250,0.9);}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;color:var(--accent);white-space:nowrap;}
+.nav-links{display:flex;gap:0.25rem;overflow-x:auto;flex:1;scrollbar-width:none;}
+.nav-links::-webkit-scrollbar{display:none;}
+.nav-link{padding:0.35rem 0.75rem;border-radius:6px;font-size:0.78rem;color:var(--text2);cursor:pointer;white-space:nowrap;transition:all 0.2s;border:none;background:none;font-family:'DM Sans',sans-serif;}
+.nav-link:hover,.nav-link.active{background:var(--accent);color:#fff;}
+#themeBtn{margin-left:auto;background:var(--card2);border:1px solid var(--border);color:var(--text);padding:0.35rem 0.9rem;border-radius:8px;cursor:pointer;font-size:0.8rem;white-space:nowrap;font-family:'DM Sans',sans-serif;transition:all 0.2s;}
+#themeBtn:hover{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+/* SECTIONS */
+section{padding:5rem 2rem;max-width:1400px;margin:0 auto;}
+.section-header{margin-bottom:3rem;}
+.section-tag{display:inline-block;font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--accent);background:rgba(108,99,255,0.12);padding:0.3rem 0.8rem;border-radius:20px;border:1px solid rgba(108,99,255,0.3);margin-bottom:0.75rem;letter-spacing:0.05em;}
+.section-title{font-family:'Syne',sans-serif;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:800;line-height:1.1;margin-bottom:0.75rem;}
+.section-sub{color:var(--text2);font-size:1rem;max-width:600px;}
+
+/* CARDS */
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;transition:all 0.3s;}
+.card:hover{border-color:var(--border2);box-shadow:var(--glow);transform:translateY(-2px);}
+.card2{background:var(--card2);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;}
+
+/* GRID LAYOUTS */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem;}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;padding-top:56px;position:relative;overflow:hidden;}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 60% 40%,rgba(108,99,255,0.12) 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 20% 70%,rgba(78,205,196,0.08) 0%,transparent 50%);pointer-events:none;}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);background-size:60px 60px;opacity:0.3;pointer-events:none;}
+.hero-inner{position:relative;z-index:1;max-width:900px;text-align:center;}
+.hero-eyebrow{font-family:'JetBrains Mono',monospace;font-size:0.8rem;color:var(--accent2);letter-spacing:0.15em;margin-bottom:1.25rem;opacity:0.9;}
+.hero-title{font-family:'Syne',sans-serif;font-size:clamp(2.2rem,5vw,4rem);font-weight:800;line-height:1.05;margin-bottom:1.25rem;background:linear-gradient(135deg,#fff 0%,var(--accent) 50%,var(--accent2) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hero-sub{font-size:1.1rem;color:var(--text2);margin-bottom:2.5rem;max-width:600px;margin-left:auto;margin-right:auto;}
+.score-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem;margin-bottom:2rem;}
+.score-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.25rem 1.75rem;min-width:160px;position:relative;overflow:hidden;}
+.score-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--c,var(--accent));}
+.score-val{font-family:'Syne',sans-serif;font-size:2.4rem;font-weight:800;color:var(--c,var(--accent));line-height:1;}
+.score-label{font-size:0.78rem;color:var(--text2);margin-top:0.35rem;}
+.hero-cta{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
+.btn{padding:0.75rem 1.75rem;border-radius:10px;font-weight:600;cursor:pointer;font-family:'DM Sans',sans-serif;font-size:0.9rem;transition:all 0.25s;border:none;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#7c74ff;box-shadow:0 8px 25px rgba(108,99,255,0.4);}
+.btn-outline{background:transparent;color:var(--text);border:1px solid var(--border2);}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent);}
+
+/* INSIGHT BANNER */
+.insight-banner{background:linear-gradient(135deg,rgba(108,99,255,0.15),rgba(78,205,196,0.1));border:1px solid rgba(108,99,255,0.3);border-radius:var(--radius);padding:1.25rem 1.75rem;margin-bottom:2rem;display:flex;align-items:flex-start;gap:1rem;}
+.insight-icon{font-size:1.5rem;flex-shrink:0;}
+.insight-text{font-size:0.9rem;color:var(--text2);}
+.insight-text strong{color:var(--accent4);font-weight:600;}
+
+/* TAGS */
+.tag{display:inline-block;padding:0.2rem 0.6rem;border-radius:20px;font-size:0.7rem;font-weight:600;letter-spacing:0.04em;font-family:'JetBrains Mono',monospace;}
+.tag-have{background:rgba(34,197,94,0.15);color:#22c55e;border:1px solid rgba(34,197,94,0.3);}
+.tag-priority{background:rgba(255,209,102,0.15);color:#ffd166;border:1px solid rgba(255,209,102,0.4);}
+.tag-must{background:rgba(239,68,68,0.15);color:#ef4444;border:1px solid rgba(239,68,68,0.3);}
+.tag-build{background:rgba(59,130,246,0.15);color:#60a5fa;border:1px solid rgba(59,130,246,0.3);}
+.tag-learn{background:rgba(160,160,192,0.15);color:#a0a0c0;border:1px solid rgba(160,160,192,0.3);}
+.tag-usp{background:rgba(255,107,157,0.15);color:#ff6b9d;border:1px solid rgba(255,107,157,0.3);}
+.tag-deepen{background:rgba(108,99,255,0.15);color:#a78bfa;border:1px solid rgba(108,99,255,0.3);}
+.tag-free{background:rgba(34,197,94,0.12);color:#4ade80;border:1px solid rgba(34,197,94,0.25);}
+.tag-paid{background:rgba(249,115,22,0.12);color:#fb923c;border:1px solid rgba(249,115,22,0.25);}
+
+/* SKILL BARS */
+.skill-row{margin-bottom:1rem;}
+.skill-meta{display:flex;align-items:center;justify-content:space-between;margin-bottom:0.4rem;flex-wrap:wrap;gap:0.35rem;}
+.skill-name{font-size:0.88rem;font-weight:500;}
+.skill-tags{display:flex;gap:0.35rem;flex-wrap:wrap;}
+.skill-pct{font-family:'JetBrains Mono',monospace;font-size:0.78rem;color:var(--text3);}
+.bar-track{height:8px;background:var(--bg2);border-radius:4px;overflow:hidden;}
+.bar-fill{height:100%;border-radius:4px;transition:width 1.2s cubic-bezier(0.4,0,0.2,1);background:var(--fill,var(--accent));}
+
+/* RADAR CHART WRAPPER */
+.chart-wrap{position:relative;width:100%;max-width:420px;margin:0 auto;padding:1rem;}
+
+/* CAREER ROLE CARDS */
+.role-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;cursor:pointer;transition:all 0.3s;position:relative;overflow:hidden;}
+.role-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--rc,var(--accent)),transparent);opacity:0;transition:opacity 0.3s;}
+.role-card:hover{border-color:var(--rc,var(--accent));box-shadow:0 0 30px rgba(108,99,255,0.2);transform:translateY(-3px);}
+.role-card:hover::after{opacity:0.04;}
+.role-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;margin-bottom:0.25rem;}
+.role-subtitle{font-size:0.8rem;color:var(--text2);margin-bottom:1rem;}
+.role-scores{display:grid;grid-template-columns:repeat(4,1fr);gap:0.5rem;}
+.rs{text-align:center;}
+.rs-val{font-family:'JetBrains Mono',monospace;font-size:1rem;font-weight:700;color:var(--rc,var(--accent));}
+.rs-label{font-size:0.65rem;color:var(--text3);margin-top:0.1rem;}
+.role-action{margin-top:1rem;padding:0.5rem 1rem;background:rgba(108,99,255,0.1);border:1px solid rgba(108,99,255,0.25);border-radius:8px;font-size:0.8rem;color:var(--accent);cursor:pointer;width:100%;text-align:center;transition:all 0.2s;font-family:'DM Sans',sans-serif;}
+.role-action:hover{background:var(--accent);color:#fff;}
+
+/* PHASE TIMELINE */
+.phase-timeline{position:relative;padding-left:2rem;}
+.phase-timeline::before{content:'';position:absolute;left:0.5rem;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--accent),var(--accent2));}
+.phase-item{position:relative;margin-bottom:2rem;}
+.phase-dot{position:absolute;left:-1.6rem;top:0.3rem;width:14px;height:14px;border-radius:50%;background:var(--accent);border:2px solid var(--bg);box-shadow:0 0 0 3px rgba(108,99,255,0.3);}
+.phase-label{font-family:'JetBrains Mono',monospace;font-size:0.7rem;color:var(--accent);margin-bottom:0.35rem;}
+.phase-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;margin-bottom:0.5rem;}
+.phase-meta{display:flex;flex-wrap:wrap;gap:0.5rem;margin-top:0.75rem;}
+.meta-chip{background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:0.25rem 0.75rem;font-size:0.75rem;color:var(--text2);}
+.meta-chip span{color:var(--accent4);font-weight:600;}
+
+/* YEAR TIMELINE */
+.year-grid{display:grid;gap:1.5rem;}
+.year-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;position:relative;overflow:hidden;}
+.year-card::before{content:attr(data-year);position:absolute;right:1.5rem;top:50%;transform:translateY(-50%);font-family:'Syne',sans-serif;font-size:5rem;font-weight:800;color:var(--border);line-height:1;pointer-events:none;}
+.year-badge{font-family:'Syne',sans-serif;font-weight:800;font-size:1.6rem;color:var(--accent);margin-bottom:0.5rem;}
+.year-title{font-weight:600;font-size:1rem;margin-bottom:0.75rem;color:var(--text);}
+.year-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.75rem;position:relative;z-index:1;}
+.year-col h5{font-size:0.72rem;font-family:'JetBrains Mono',monospace;color:var(--text3);margin-bottom:0.4rem;text-transform:uppercase;letter-spacing:0.05em;}
+.year-col ul{list-style:none;}
+.year-col li{font-size:0.82rem;color:var(--text2);padding:0.2rem 0;border-bottom:1px solid var(--border);}
+.year-col li:last-child{border-bottom:none;}
+.salary-badge{display:inline-block;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:0.3rem 0.9rem;border-radius:20px;font-family:'JetBrains Mono',monospace;font-size:0.82rem;font-weight:600;margin-top:0.5rem;}
+
+/* RESOURCE LIBRARY */
+.filter-bar{display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.5rem;}
+.filter-btn{padding:0.4rem 0.9rem;border-radius:20px;font-size:0.78rem;cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--text2);transition:all 0.2s;font-family:'DM Sans',sans-serif;}
+.filter-btn:hover,.filter-btn.active{background:var(--accent);color:#fff;border-color:var(--accent);}
+.resource-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem;}
+.resource-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;transition:all 0.3s;display:flex;flex-direction:column;gap:0.75rem;}
+.resource-card:hover{border-color:var(--border2);transform:translateY(-2px);}
+.resource-card[data-hidden="true"]{display:none;}
+.res-top{display:flex;align-items:flex-start;justify-content:space-between;gap:0.75rem;}
+.res-name{font-weight:600;font-size:0.92rem;color:var(--text);line-height:1.3;}
+.res-tags{display:flex;gap:0.35rem;flex-wrap:wrap;}
+.res-meta{display:flex;gap:0.75rem;flex-wrap:wrap;}
+.res-meta-item{font-size:0.78rem;color:var(--text2);}
+.res-meta-item span{color:var(--accent4);}
+.res-desc{font-size:0.82rem;color:var(--text2);line-height:1.5;}
+.res-link{display:inline-flex;align-items:center;gap:0.4rem;font-size:0.8rem;color:var(--accent);text-decoration:none;font-weight:500;margin-top:auto;}
+.res-link:hover{color:var(--accent2);}
+.must-badge{display:inline-block;background:rgba(255,209,102,0.15);color:#ffd166;border:1px solid rgba(255,209,102,0.3);padding:0.15rem 0.5rem;border-radius:4px;font-size:0.65rem;font-family:'JetBrains Mono',monospace;}
+
+/* PORTFOLIO PROJECTS */
+.project-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;transition:all 0.3s;}
+.project-card:hover{border-color:var(--accent2);box-shadow:var(--glow2);}
+.proj-num{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--accent2);margin-bottom:0.5rem;}
+.proj-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1.05rem;margin-bottom:0.5rem;}
+.proj-problem{font-size:0.85rem;color:var(--text2);margin-bottom:1rem;border-left:3px solid var(--accent);padding-left:0.75rem;}
+.proj-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0.75rem;margin-top:0.75rem;}
+.proj-item h5{font-size:0.7rem;font-family:'JetBrains Mono',monospace;color:var(--text3);text-transform:uppercase;margin-bottom:0.3rem;}
+.proj-item p{font-size:0.82rem;color:var(--text2);}
+.proj-value{margin-top:1rem;background:rgba(78,205,196,0.08);border:1px solid rgba(78,205,196,0.2);border-radius:8px;padding:0.75rem;font-size:0.82rem;color:var(--accent2);}
+
+/* 90-DAY PLANNER */
+.planner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+.week-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;}
+.week-label{font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:var(--accent);margin-bottom:0.5rem;}
+.week-focus{font-weight:700;font-size:0.92rem;margin-bottom:0.5rem;}
+.week-tasks{list-style:none;}
+.week-tasks li{font-size:0.8rem;color:var(--text2);padding:0.2rem 0;display:flex;gap:0.5rem;align-items:baseline;}
+.week-tasks li::before{content:'→';color:var(--accent);flex-shrink:0;}
+
+/* MODAL */
+.modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);backdrop-filter:blur(8px);z-index:2000;align-items:center;justify-content:center;padding:1rem;}
+.modal-overlay.open{display:flex;}
+.modal{background:var(--card);border:1px solid var(--border2);border-radius:var(--radius);max-width:800px;width:100%;max-height:90vh;overflow-y:auto;padding:2rem;position:relative;}
+.modal-close{position:absolute;top:1rem;right:1rem;background:var(--bg2);border:1px solid var(--border);color:var(--text);width:32px;height:32px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:1rem;font-family:'DM Sans',sans-serif;}
+.modal-title{font-family:'Syne',sans-serif;font-size:1.6rem;font-weight:800;margin-bottom:0.5rem;}
+.modal-sub{font-size:0.9rem;color:var(--text2);margin-bottom:1.5rem;}
+.week-plan{margin-top:1.5rem;}
+.week-plan-item{border-left:3px solid var(--accent);padding:0.75rem 1rem;margin-bottom:1rem;background:var(--bg2);border-radius:0 8px 8px 0;}
+.week-plan-label{font-size:0.72rem;font-family:'JetBrains Mono',monospace;color:var(--accent);margin-bottom:0.3rem;}
+.week-plan-content{font-size:0.9rem;color:var(--text2);}
+
+/* COMMUNITY SECTION */
+.community-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;}
+.comm-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;transition:all 0.2s;}
+.comm-card:hover{border-color:var(--border2);}
+.comm-icon{font-size:1.75rem;margin-bottom:0.5rem;}
+.comm-name{font-weight:700;font-size:0.95rem;margin-bottom:0.25rem;}
+.comm-desc{font-size:0.8rem;color:var(--text2);margin-bottom:0.75rem;}
+.comm-link{font-size:0.8rem;color:var(--accent);text-decoration:none;}
+.comm-link:hover{color:var(--accent2);}
+
+/* BOOKS */
+.book-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;display:flex;gap:1rem;align-items:flex-start;}
+.book-spine{width:40px;height:60px;border-radius:4px;background:var(--bc,var(--accent));flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:0.5rem;color:#fff;writing-mode:vertical-rl;text-orientation:mixed;padding:4px;text-align:center;overflow:hidden;}
+.book-info{}
+.book-title{font-weight:700;font-size:0.9rem;margin-bottom:0.2rem;}
+.book-author{font-size:0.78rem;color:var(--text3);margin-bottom:0.5rem;}
+.book-reason{font-size:0.8rem;color:var(--text2);}
+
+/* AI IMPACT */
+.ai-table{width:100%;border-collapse:collapse;}
+.ai-table th{text-align:left;padding:0.75rem 1rem;background:var(--bg2);font-size:0.8rem;color:var(--text3);font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:0.05em;}
+.ai-table td{padding:0.75rem 1rem;border-bottom:1px solid var(--border);font-size:0.85rem;color:var(--text2);}
+.ai-table tr:last-child td{border-bottom:none;}
+.ai-table tr:hover td{background:rgba(108,99,255,0.04);}
+.impact-high{color:#ef4444;}
+.impact-med{color:#f97316;}
+.impact-low{color:#22c55e;}
+
+/* EXEC RECS */
+.rec-item{display:flex;gap:1rem;align-items:flex-start;padding:1rem;background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:0.75rem;transition:all 0.2s;}
+.rec-item:hover{border-color:var(--border2);}
+.rec-rank{font-family:'Syne',sans-serif;font-size:1.8rem;font-weight:800;color:var(--border2);min-width:2.5rem;line-height:1;}
+.rec-body{}
+.rec-title{font-weight:700;font-size:0.95rem;margin-bottom:0.25rem;}
+.rec-desc{font-size:0.82rem;color:var(--text2);}
+.rec-scores{display:flex;gap:0.5rem;flex-wrap:wrap;margin-top:0.5rem;}
+.rec-score{font-size:0.72rem;padding:0.15rem 0.5rem;background:var(--bg2);border-radius:4px;color:var(--text3);}
+.rec-score span{color:var(--accent4);}
+
+/* TREND GRAPHS */
+.trend-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem;}
+.trend-title{font-weight:700;font-size:1rem;margin-bottom:0.25rem;}
+.trend-sub{font-size:0.8rem;color:var(--text2);margin-bottom:1rem;}
+
+/* PROGRESS RING */
+.progress-ring{display:inline-block;position:relative;}
+.ring-svg{transform:rotate(-90deg);}
+.ring-bg{stroke:var(--border);fill:none;}
+.ring-fill{fill:none;stroke-linecap:round;transition:stroke-dashoffset 1.5s cubic-bezier(0.4,0,0.2,1);}
+.ring-text{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+.ring-val{font-family:'Syne',sans-serif;font-size:1.4rem;font-weight:800;}
+.ring-lbl{font-size:0.65rem;color:var(--text3);}
+
+/* YOUTUBE / TOOLS */
+.yt-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;display:flex;gap:0.75rem;align-items:flex-start;transition:all 0.2s;}
+.yt-card:hover{border-color:var(--border2);}
+.yt-icon{font-size:1.5rem;flex-shrink:0;}
+.yt-name{font-weight:700;font-size:0.9rem;margin-bottom:0.2rem;}
+.yt-sub{font-size:0.78rem;color:var(--text2);}
+.yt-link{font-size:0.78rem;color:var(--accent);text-decoration:none;display:block;margin-top:0.4rem;}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  #topnav{padding:0 1rem;}
+  section{padding:3.5rem 1rem;}
+  .hero-title{font-size:2rem;}
+  .score-grid{gap:0.75rem;}
+  .score-card{padding:1rem 1.25rem;min-width:130px;}
+  .year-card::before{font-size:3rem;}
+}
+
+/* ANIMATIONS */
+@keyframes fadeInUp{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+.animate-in{animation:fadeInUp 0.6s ease forwards;}
+.floating{animation:float 4s ease-in-out infinite;}
+
+/* DIVIDER */
+.divider{border:none;border-top:1px solid var(--border);margin:0;}
+
+/* CHART CONTAINERS */
+.chart-container{position:relative;height:320px;}
+.chart-container-sm{position:relative;height:240px;}
+
+/* STICKY KEY INSIGHT */
+.key-insight{background:linear-gradient(135deg,rgba(255,209,102,0.1),rgba(108,99,255,0.1));border:1px solid rgba(255,209,102,0.3);border-radius:var(--radius);padding:1.5rem;margin-bottom:2rem;}
+.key-insight-title{font-family:'Syne',sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:0.5rem;color:var(--accent4);}
+.key-insight p{font-size:0.9rem;color:var(--text2);line-height:1.6;}
+</style>
+</head>
+<body>
+
+<!-- TOP NAV -->
+<nav id="topnav">
+  <div class="nav-logo">PM · 2026–2035</div>
+  <div class="nav-links">
+    <button class="nav-link active" onclick="scrollTo('hero')">Home</button>
+    <button class="nav-link" onclick="scrollTo('profile')">Profile</button>
+    <button class="nav-link" onclick="scrollTo('forecast')">Forecast</button>
+    <button class="nav-link" onclick="scrollTo('roles')">Roles</button>
+    <button class="nav-link" onclick="scrollTo('servicenow')">ServiceNow</button>
+    <button class="nav-link" onclick="scrollTo('salesforce')">Salesforce</button>
+    <button class="nav-link" onclick="scrollTo('sap')">SAP</button>
+    <button class="nav-link" onclick="scrollTo('pm')">PM</button>
+    <button class="nav-link" onclick="scrollTo('ba')">BA</button>
+    <button class="nav-link" onclick="scrollTo('data')">Data</button>
+    <button class="nav-link" onclick="scrollTo('ai-impact')">AI Impact</button>
+    <button class="nav-link" onclick="scrollTo('timeline')">Timeline</button>
+    <button class="nav-link" onclick="scrollTo('portfolio')">Portfolio</button>
+    <button class="nav-link" onclick="scrollTo('resources')">Resources</button>
+    <button class="nav-link" onclick="scrollTo('youtube')">YouTube</button>
+    <button class="nav-link" onclick="scrollTo('community')">Community</button>
+    <button class="nav-link" onclick="scrollTo('books')">Books</button>
+    <button class="nav-link" onclick="scrollTo('planner')">90-Day</button>
+    <button class="nav-link" onclick="scrollTo('exec')">Executive</button>
+  </div>
+  <button id="themeBtn" onclick="toggleTheme()">☀ Light</button>
+</nav>
+
+<!-- ═══════════════════════════════════════ HERO ═══════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner animate-in">
+    <p class="hero-eyebrow">PRATIBHA MISHRA · CAREER INTELLIGENCE DASHBOARD</p>
+    <h1 class="hero-title">Future-Proof Career<br/>Roadmap 2026–2035</h1>
+    <p class="hero-sub">Learning Experience Design + Product Enablement + AI + Business Transformation + Enterprise SaaS — A personalized decade strategy targeting ₹25–40+ LPA</p>
+    <div class="score-grid">
+      <div class="score-card" style="--c:#6c63ff"><div class="score-val" id="scoreProfile">0</div><div class="score-label">Current Profile Score</div></div>
+      <div class="score-card" style="--c:#4ecdc4"><div class="score-val" id="scoreFuture">0</div><div class="score-label">Future Readiness Score</div></div>
+      <div class="score-card" style="--c:#ffd166"><div class="score-val" id="scoreAI">0</div><div class="score-label">AI Readiness Score</div></div>
+      <div class="score-card" style="--c:#ff6b9d"><div class="score-val" id="scoreSalary">0</div><div class="score-label">Salary Potential Score</div></div>
+    </div>
+    <div class="hero-cta">
+      <button class="btn btn-primary" onclick="scrollTo('planner')">🚀 Start Your 90-Day Sprint</button>
+      <button class="btn btn-outline" onclick="scrollTo('resources')">📚 Resource Library</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════ KEY INSIGHT ═══════════════════════════════════════ -->
+<div style="max-width:1400px;margin:0 auto;padding:0 2rem;">
+  <div class="key-insight">
+    <div class="key-insight-title">⚡ Single Most Important Insight</div>
+    <p><strong style="color:var(--accent4)">Power BI PL-300</strong> appears as a priority in <strong style="color:var(--accent4)">6 out of 10 roles</strong> — it's the one certification that unlocks the most doors right now regardless of which direction you go. After that, <strong style="color:var(--accent)">ServiceNow CSA</strong> and <strong style="color:var(--accent2)">Prosci ADKAR</strong> are the next two most cross-cutting credentials. Your first 90 days: ServiceNow Now Learning (free) → Power BI PL-300 on Microsoft Learn (free) → ECBA (parallel) → Salesforce Trailhead Ranger (evenings).</p>
+  </div>
+</div>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 1: PROFILE ═══════════════════════════════════════ -->
+<section id="profile">
+  <div class="section-header">
+    <span class="section-tag">SECTION 01</span>
+    <h2 class="section-title">Current Profile Assessment</h2>
+    <p class="section-sub">Analyzing 6+ years of L&D experience against the future market — where you are strong, where the gaps are.</p>
+  </div>
+
+  <div class="insight-banner">
+    <span class="insight-icon">💡</span>
+    <div class="insight-text">Your <strong>instructional design + LMS + product training</strong> foundation is genuinely rare — most business analysts and product managers lack your ability to create learning architectures. This is your <strong>USP</strong> that commands premium salaries in SaaS companies. Tags explain your current position against each skill.</div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;flex-wrap:wrap;">
+    <div class="card">
+      <h3 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1.25rem;">Skills Matrix</h3>
+      <div id="skillBars"></div>
+    </div>
+    <div class="card">
+      <h3 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">Capability Radar</h3>
+      <div class="chart-wrap"><div class="chart-container"><canvas id="radarChart"></canvas></div></div>
+    </div>
+  </div>
+
+  <div style="margin-top:1.5rem;">
+    <div class="card">
+      <h3 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1.25rem;">Tag Legend</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+        <div><span class="tag tag-have">HAVE</span> <span style="font-size:0.82rem;color:var(--text2);margin-left:0.4rem;">You already have this — document it in portfolio</span></div>
+        <div><span class="tag tag-priority">PRIORITY</span> <span style="font-size:0.82rem;color:var(--text2);margin-left:0.4rem;">Highest salary impact — do first</span></div>
+        <div><span class="tag tag-must">MUST</span> <span style="font-size:0.82rem;color:var(--text2);margin-left:0.4rem;">Non-negotiable for your target roles</span></div>
+        <div><span class="tag tag-build">BUILD</span> <span style="font-size:0.82rem;color:var(--text2);margin-left:0.4rem;">Core gap to close within 1–2 years</span></div>
+        <div><span class="tag tag-learn">LEARN</span> <span style="font-size:0.82rem;color:var(--text2);margin-left:0.4rem;">Nice to have — year 3+</span></div>
+        <div><span class="tag tag-usp">USP</span> <span style="font-size:0.82rem;color:var(--text2);margin-left:0.4rem;">Your unique selling point vs other candidates</span></div>
+        <div><span class="tag tag-deepen">DEEPEN</span> <span style="font-size:0.82rem;color:var(--text2);margin-left:0.4rem;">You have basics — go advanced</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 2: FORECAST ═══════════════════════════════════════ -->
+<section id="forecast">
+  <div class="section-header">
+    <span class="section-tag">SECTION 02</span>
+    <h2 class="section-title">Industry Forecast 2026–2035</h2>
+    <p class="section-sub">Market demand projections based on Gartner, McKinsey, LinkedIn Future of Jobs, WEF, and Deloitte research.</p>
+  </div>
+  <div class="grid2">
+    <div class="trend-card">
+      <div class="trend-title">AI-Powered Learning Jobs Growth</div>
+      <div class="trend-sub">Projected demand increase — AI Learning Designer roles</div>
+      <div class="chart-container-sm"><canvas id="trendChart1"></canvas></div>
+    </div>
+    <div class="trend-card">
+      <div class="trend-title">Enterprise SaaS Training Market</div>
+      <div class="trend-sub">Customer Education & Enablement market size ($B)</div>
+      <div class="chart-container-sm"><canvas id="trendChart2"></canvas></div>
+    </div>
+    <div class="trend-card">
+      <div class="trend-title">Data & Analytics Demand</div>
+      <div class="trend-sub">Power BI / Tableau / AI Analytics adoption in enterprises</div>
+      <div class="chart-container-sm"><canvas id="trendChart3"></canvas></div>
+    </div>
+    <div class="trend-card">
+      <div class="trend-title">Digital Adoption Platform Market</div>
+      <div class="trend-sub">DAP tools market growth (WalkMe, Pendo, Whatfix)</div>
+      <div class="chart-container-sm"><canvas id="trendChart4"></canvas></div>
+    </div>
+  </div>
+  <div style="margin-top:1.5rem;" class="grid3">
+    <div class="card2"><div style="font-size:1.75rem;margin-bottom:0.5rem;">📈</div><h4 style="font-weight:700;margin-bottom:0.4rem;">AI Business Analyst</h4><p style="font-size:0.82rem;color:var(--text2);">WEF 2025: One of the fastest-growing roles. 40% increase in postings by 2026. Your LD background + BA pivot = uniquely competitive.</p></div>
+    <div class="card2"><div style="font-size:1.75rem;margin-bottom:0.5rem;">🎓</div><h4 style="font-weight:700;margin-bottom:0.4rem;">Customer Education</h4><p style="font-size:0.82rem;color:var(--text2);">SaaS companies spending 3–8% of ARR on customer education. CEd roles growing 28% YoY. Your strongest existing credential.</p></div>
+    <div class="card2"><div style="font-size:1.75rem;margin-bottom:0.5rem;">⚡</div><h4 style="font-weight:700;margin-bottom:0.4rem;">Digital Adoption</h4><p style="font-size:0.82rem;color:var(--text2);">DAP market to reach $12B by 2028 (Gartner). Combines your LX skills with product analytics — immediate pivot opportunity.</p></div>
+    <div class="card2"><div style="font-size:1.75rem;margin-bottom:0.5rem;">🔧</div><h4 style="font-weight:700;margin-bottom:0.4rem;">ServiceNow Ecosystem</h4><p style="font-size:0.82rem;color:var(--text2);">ServiceNow CSA & BA roles command ₹18–32 LPA in India. Platform skills are enterprise-standard for transformation roles.</p></div>
+    <div class="card2"><div style="font-size:1.75rem;margin-bottom:0.5rem;">☁️</div><h4 style="font-weight:700;margin-bottom:0.4rem;">Salesforce BA</h4><p style="font-size:0.82rem;color:var(--text2);">160,000+ Salesforce jobs in India by 2026. BA + Admin + Trailhead = ₹20–35 LPA range. Free learning via Trailhead.</p></div>
+    <div class="card2"><div style="font-size:1.75rem;margin-bottom:0.5rem;">📊</div><h4 style="font-weight:700;margin-bottom:0.4rem;">Power BI Analytics</h4><p style="font-size:0.82rem;color:var(--text2);">PL-300 certified professionals earn 22% more. L&D Analytics + Power BI = extremely rare combination valued in global SaaS.</p></div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 3: ROLES ═══════════════════════════════════════ -->
+<section id="roles">
+  <div class="section-header">
+    <span class="section-tag">SECTION 03</span>
+    <h2 class="section-title">Top Career Paths — Ranked</h2>
+    <p class="section-sub">Scored on Growth, AI Resistance, Salary potential, and Market Demand. Click "Deep dive ↗" for a week-by-week plan.</p>
+  </div>
+  <div id="roleCards" class="grid2"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 4: SERVICENOW ═══════════════════════════════════════ -->
+<section id="servicenow">
+  <div class="section-header">
+    <span class="section-tag">SECTION 04</span>
+    <h2 class="section-title">ServiceNow Roadmap</h2>
+    <p class="section-sub">Prioritized for your profile: BA path first, CSA second. Development and technical paths deprioritized for ₹25–40 LPA goal.</p>
+  </div>
+  <div class="insight-banner">
+    <span class="insight-icon">🎯</span>
+    <div class="insight-text"><strong>Free start today:</strong> ServiceNow Now Learning — get your free PDI (personal developer instance) at <strong>developer.servicenow.com</strong>. Zero cost to start. The AI Business Process Analyst certification is the sweet spot for your profile.</div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;">
+    <div class="phase-timeline" id="snPhases"></div>
+    <div class="card">
+      <h4 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">Salary Impact by Phase</h4>
+      <div class="chart-container"><canvas id="snSalaryChart"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 5: SALESFORCE ═══════════════════════════════════════ -->
+<section id="salesforce">
+  <div class="section-header">
+    <span class="section-tag">SECTION 05</span>
+    <h2 class="section-title">Salesforce Roadmap</h2>
+    <p class="section-sub">Trailhead is entirely free — one of the best free learning platforms in enterprise tech. Your target: Ranger rank → Admin → BA.</p>
+  </div>
+  <div class="insight-banner">
+    <span class="insight-icon">☁️</span>
+    <div class="insight-text"><strong>trailhead.salesforce.com</strong> — 100% free, gamified, employer-verified. Salesforce Admin (ADM-201) + Business Analyst = ₹18–28 LPA. Customer Success + Enablement path leverages your existing LX skills directly.</div>
+  </div>
+  <div class="phase-timeline" id="sfPhases"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 6: SAP ═══════════════════════════════════════ -->
+<section id="sap">
+  <div class="section-header">
+    <span class="section-tag">SECTION 06</span>
+    <h2 class="section-title">SAP Roadmap</h2>
+    <p class="section-sub">Focus on SAP SuccessFactors and SAP Enable Now — directly aligned with your L&D background. Skip heavy SAP ABAP technical paths.</p>
+  </div>
+  <div class="insight-banner">
+    <span class="insight-icon">🏗️</span>
+    <div class="insight-text"><strong>openSAP.com</strong> — free SAP learning platform. SAP SuccessFactors LMS Administrator is a direct extension of your current Workday/Moodle LMS skills. SAP Enable Now = digital adoption tool similar to WalkMe.</div>
+  </div>
+  <div class="phase-timeline" id="sapPhases"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 7: PM ═══════════════════════════════════════ -->
+<section id="pm">
+  <div class="section-header">
+    <span class="section-tag">SECTION 07</span>
+    <h2 class="section-title">Project Management Roadmap</h2>
+    <p class="section-sub">Agile/Scrum first (fastest ROI), CAPM as foundation, PMP when you have the project hours. AI-PM is the emerging premium track.</p>
+  </div>
+  <div class="phase-timeline" id="pmPhases"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 8: BA ═══════════════════════════════════════ -->
+<section id="ba">
+  <div class="section-header">
+    <span class="section-tag">SECTION 08</span>
+    <h2 class="section-title">Business Analysis Roadmap</h2>
+    <p class="section-sub">ECBA → CBAP is your BA certification path. Your stakeholder management and training needs analysis experience directly transfers.</p>
+  </div>
+  <div class="insight-banner">
+    <span class="insight-icon">📋</span>
+    <div class="insight-text">Your <strong>Training Needs Analysis</strong> experience IS business analysis — you just need to reframe it using BABOK language. ECBA exam: $85 USD. CBAP: $325. These open ₹20–30 LPA BA roles in enterprise SaaS.</div>
+  </div>
+  <div class="phase-timeline" id="baPhases"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 9: DATA ═══════════════════════════════════════ -->
+<section id="data">
+  <div class="section-header">
+    <span class="section-tag">SECTION 09</span>
+    <h2 class="section-title">Data Analytics Roadmap</h2>
+    <p class="section-sub">Beginner to Advanced. Power BI PL-300 is your fastest credential with maximum cross-role impact. SQL is non-negotiable.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;">
+    <div class="phase-timeline" id="dataPhases"></div>
+    <div class="card">
+      <h4 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">Analytics Skill Progression</h4>
+      <div class="chart-container"><canvas id="dataChart"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 10: AI IMPACT ═══════════════════════════════════════ -->
+<section id="ai-impact">
+  <div class="section-header">
+    <span class="section-tag">SECTION 10</span>
+    <h2 class="section-title">AI & ML Evolution Impact 2026–2035</h2>
+    <p class="section-sub">What gets automated, what gets amplified, and where your unique human+AI combination commands a premium.</p>
+  </div>
+  <div class="grid2" style="margin-bottom:2rem;">
+    <div class="card">
+      <h4 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;color:var(--red);">⚠️ Skills Becoming Obsolete</h4>
+      <table class="ai-table">
+        <tr><th>Skill</th><th>Timeline</th><th>Risk</th></tr>
+        <tr><td>Manual SCORM content production</td><td>2026–27</td><td class="impact-high">High</td></tr>
+        <tr><td>Static PDF training manuals</td><td>2026</td><td class="impact-high">High</td></tr>
+        <tr><td>Basic LMS admin (Moodle)</td><td>2027–28</td><td class="impact-med">Medium</td></tr>
+        <tr><td>Generic e-learning development</td><td>2026–27</td><td class="impact-high">High</td></tr>
+        <tr><td>Manual reporting / Excel dashboards</td><td>2026</td><td class="impact-high">High</td></tr>
+        <tr><td>Basic instructional writing</td><td>2027</td><td class="impact-med">Medium</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h4 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;color:var(--green);">✅ Skills Becoming More Valuable</h4>
+      <table class="ai-table">
+        <tr><th>Skill</th><th>Premium by</th><th>Growth</th></tr>
+        <tr><td>AI Learning Strategy & Architecture</td><td>2026</td><td class="impact-low">+85%</td></tr>
+        <tr><td>Prompt Engineering for L&D</td><td>2026</td><td class="impact-low">+120%</td></tr>
+        <tr><td>Learning Analytics + AI Insight</td><td>2027</td><td class="impact-low">+95%</td></tr>
+        <tr><td>Human-centered Change Management</td><td>2026</td><td class="impact-low">+60%</td></tr>
+        <tr><td>Digital Adoption Strategy</td><td>2026</td><td class="impact-low">+75%</td></tr>
+        <tr><td>AI Business Process Analysis</td><td>2026</td><td class="impact-low">+110%</td></tr>
+        <tr><td>Enterprise AI Governance</td><td>2028</td><td class="impact-low">+150%</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="card">
+    <h4 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1rem;">AI Disruption Timeline by Domain</h4>
+    <div class="chart-container"><canvas id="aiImpactChart"></canvas></div>
+  </div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 11: TIMELINE ═══════════════════════════════════════ -->
+<section id="timeline">
+  <div class="section-header">
+    <span class="section-tag">SECTION 11</span>
+    <h2 class="section-title">Unified Learning Roadmap 2026–2035</h2>
+    <p class="section-sub">Year-by-year plan with goals, certifications, expected salary, and AI readiness at each stage.</p>
+  </div>
+  <div class="year-grid" id="yearTimeline"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ SECTION 12: PORTFOLIO ═══════════════════════════════════════ -->
+<section id="portfolio">
+  <div class="section-header">
+    <span class="section-tag">SECTION 12</span>
+    <h2 class="section-title">Portfolio Projects — Enterprise Grade</h2>
+    <p class="section-sub">12 projects designed to prove your skills to enterprise SaaS employers. Each has a business problem, tools, and portfolio value.</p>
+  </div>
+  <div class="grid2" id="portfolioProjects"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ RESOURCE LIBRARY ═══════════════════════════════════════ -->
+<section id="resources">
+  <div class="section-header">
+    <span class="section-tag">RESOURCES</span>
+    <h2 class="section-title">Interactive Resource Library</h2>
+    <p class="section-sub">40+ curated resources across 11 skill domains — filter by domain, see cost, time, and direct links. Free resources marked clearly.</p>
+  </div>
+
+  <div class="insight-banner">
+    <span class="insight-icon">💰</span>
+    <div class="insight-text">You can build a <strong>credible portfolio spending under ₹15,000 total in year one</strong> — essentially just the PL-300 exam fee + ECBA + one Udemy course. ServiceNow Now Learning, Salesforce Trailhead, Mode Analytics SQL, DeepLearning.AI, openSAP, Pendo Academy, WalkMe University, and Whatfix Academy are all <strong>completely free and genuinely excellent</strong>.</div>
+  </div>
+
+  <div class="filter-bar" id="resourceFilters"></div>
+  <div class="resource-grid" id="resourceGrid"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ YOUTUBE ═══════════════════════════════════════ -->
+<section id="youtube">
+  <div class="section-header">
+    <span class="section-tag">YOUTUBE CHANNELS</span>
+    <h2 class="section-title">YouTube Learning Channels</h2>
+    <p class="section-sub">The best free video learning for every domain in your roadmap.</p>
+  </div>
+  <div class="grid3" id="youtubeGrid"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ COMMUNITY ═══════════════════════════════════════ -->
+<section id="community">
+  <div class="section-header">
+    <span class="section-tag">COMMUNITY & FORUMS</span>
+    <h2 class="section-title">Communities & Forums</h2>
+    <p class="section-sub">Where professionals in your target roles hang out, share knowledge, and hire. Show up consistently.</p>
+  </div>
+  <div class="community-grid" id="communityGrid"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ BOOKS ═══════════════════════════════════════ -->
+<section id="books">
+  <div class="section-header">
+    <span class="section-tag">BOOKS & READING LIST</span>
+    <h2 class="section-title">Essential Reading List</h2>
+    <p class="section-sub">12 books that directly support your career transformation — each selected for practical, not theoretical, value.</p>
+  </div>
+  <div class="grid2" id="booksGrid"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ TOOLS ═══════════════════════════════════════ -->
+<section id="tools">
+  <div class="section-header">
+    <span class="section-tag">TOOLS & PRACTICE PLATFORMS</span>
+    <h2 class="section-title">Tools & Practice Platforms</h2>
+    <p class="section-sub">Hands-on environments where you actually build the skills, not just watch videos.</p>
+  </div>
+  <div class="grid3" id="toolsGrid"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ 90-DAY PLANNER ═══════════════════════════════════════ -->
+<section id="planner">
+  <div class="section-header">
+    <span class="section-tag">90-DAY SPRINT PLAN</span>
+    <h2 class="section-title">Your First 90 Days</h2>
+    <p class="section-sub">The highest-ROI starting sequence given your profile. Weeks are structured for someone with a full-time job — 1–2 hours per weekday, 3–4 hours each weekend day.</p>
+  </div>
+  <div class="insight-banner">
+    <span class="insight-icon">🏁</span>
+    <div class="insight-text">Recommended sequence: <strong>1.</strong> ServiceNow Fundamentals on Now Learning (free, start today) → <strong>2.</strong> Power BI PL-300 prep on Microsoft Learn (free) → book exam for month 3 → <strong>3.</strong> BABOK v3 reading + ECBA application (parallel) → <strong>4.</strong> Salesforce Trailhead Ranger rank (evenings, self-paced, free)</div>
+  </div>
+  <div class="planner-grid" id="plannerGrid"></div>
+</section>
+
+<hr class="divider"/>
+
+<!-- ═══════════════════════════════════════ EXEC RECS ═══════════════════════════════════════ -->
+<section id="exec">
+  <div class="section-header">
+    <span class="section-tag">SECTION 13</span>
+    <h2 class="section-title">Executive Recommendations</h2>
+    <p class="section-sub">Top 10 certifications, skills, projects, and opportunities — ranked by ROI, future demand, AI resistance, and salary growth.</p>
+  </div>
+  <div class="grid2">
+    <div>
+      <h3 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1.25rem;">🏅 Top 10 Certifications</h3>
+      <div id="topCerts"></div>
+    </div>
+    <div>
+      <h3 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1.25rem;">⚡ Top 10 Skills</h3>
+      <div id="topSkills"></div>
+    </div>
+    <div>
+      <h3 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1.25rem;">🗂️ Top 10 Projects</h3>
+      <div id="topProjects"></div>
+    </div>
+    <div>
+      <h3 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:1.25rem;">🎯 Top 10 Opportunities</h3>
+      <div id="topOpps"></div>
+    </div>
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="roleModal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════ JAVASCRIPT ═══════════════════════════════════════ -->
+<script>
+// ─── THEME ───
+function toggleTheme(){
+  const html=document.documentElement;
+  const isDark=html.getAttribute('data-theme')==='dark';
+  html.setAttribute('data-theme',isDark?'light':'dark');
+  document.getElementById('themeBtn').textContent=isDark?'🌙 Dark':'☀ Light';
+  redrawCharts();
+}
+
+function scrollTo(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+// ─── HERO COUNTER ANIMATION ───
+function animateCounter(el,target,suffix=''){
+  let start=0,dur=1800;
+  const step=timestamp=>{
+    if(!start) start=timestamp;
+    const prog=Math.min((timestamp-start)/dur,1);
+    el.textContent=Math.floor(prog*target)+suffix;
+    if(prog<1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+window.addEventListener('load',()=>{
+  animateCounter(document.getElementById('scoreProfile'),78,'/100');
+  animateCounter(document.getElementById('scoreFuture'),82,'/100');
+  animateCounter(document.getElementById('scoreAI'),65,'/100');
+  animateCounter(document.getElementById('scoreSalary'),88,'/100');
+  animateSkillBars();
+  initCharts();
+});
+
+// ─── SKILL BARS ───
+const skills=[
+  {name:'Instructional Design',pct:88,fill:'#6c63ff',tags:['have','usp']},
+  {name:'Learning Experience Design',pct:85,fill:'#6c63ff',tags:['have','usp']},
+  {name:'LMS Administration',pct:82,fill:'#6c63ff',tags:['have','deepen']},
+  {name:'Articulate Storyline / Rise 360',pct:80,fill:'#6c63ff',tags:['have']},
+  {name:'Product Training & SaaS Enablement',pct:78,fill:'#4ecdc4',tags:['have','usp']},
+  {name:'Customer Education',pct:75,fill:'#4ecdc4',tags:['have','deepen']},
+  {name:'Training Needs Analysis',pct:80,fill:'#4ecdc4',tags:['have','usp']},
+  {name:'SCORM / xAPI',pct:75,fill:'#4ecdc4',tags:['have']},
+  {name:'Stakeholder Management',pct:72,fill:'#ffd166',tags:['have','deepen']},
+  {name:'Power BI / Data Analytics',pct:20,fill:'#ffd166',tags:['priority','must']},
+  {name:'ServiceNow (CSA / BA)',pct:5,fill:'#ffd166',tags:['priority','build']},
+  {name:'Salesforce (Admin / BA)',pct:5,fill:'#ff6b9d',tags:['priority','build']},
+  {name:'Business Analysis (BABOK)',pct:30,fill:'#ff6b9d',tags:['build','must']},
+  {name:'SQL',pct:15,fill:'#ff6b9d',tags:['build','must']},
+  {name:'Agile / Scrum / SAFe',pct:25,fill:'#22c55e',tags:['build']},
+  {name:'SAP SuccessFactors / Enable Now',pct:10,fill:'#22c55e',tags:['build']},
+  {name:'Python / AI Analytics',pct:5,fill:'#f97316',tags:['learn']},
+  {name:'Prompt Engineering',pct:20,fill:'#f97316',tags:['priority','build']},
+  {name:'Digital Adoption (Pendo/WalkMe)',pct:25,fill:'#3b82f6',tags:['deepen']},
+  {name:'Change Management (ADKAR/Prosci)',pct:30,fill:'#3b82f6',tags:['priority','build']},
+];
+
+function animateSkillBars(){
+  const c=document.getElementById('skillBars');
+  c.innerHTML='';
+  skills.forEach(s=>{
+    const div=document.createElement('div');
+    div.className='skill-row';
+    const tagHtml=s.tags.map(t=>`<span class="tag tag-${t}">${t.toUpperCase()}</span>`).join('');
+    div.innerHTML=`<div class="skill-meta"><span class="skill-name">${s.name}</span><div class="skill-tags">${tagHtml}</div><span class="skill-pct">${s.pct}%</span></div><div class="bar-track"><div class="bar-fill" style="width:0%;--fill:${s.fill}" data-pct="${s.pct}"></div></div>`;
+    c.appendChild(div);
+  });
+  setTimeout(()=>{
+    document.querySelectorAll('.bar-fill').forEach(el=>{
+      el.style.width=el.dataset.pct+'%';
+    });
+  },200);
+}
+
+// ─── CHARTS ───
+let charts={};
+function getColors(){
+  return {grid:'rgba(160,160,192,0.1)',text:'rgba(160,160,192,0.8)'};
+}
+
+function redrawCharts(){
+  Object.values(charts).forEach(c=>{if(c&&c.destroy)c.destroy();});
+  charts={};
+  initCharts();
+}
+
+function initCharts(){
+  const {grid:gridColor,text:textColor}=getColors();
+
+  // RADAR
+  const rCtx=document.getElementById('radarChart').getContext('2d');
+  charts.radar=new Chart(rCtx,{type:'radar',data:{
+    labels:['Instructional Design','LX Design','LMS Admin','Product Enablement','Customer Education','BA Skills','Data Analytics','PM Skills','SaaS Platforms','AI/Prompt Eng'],
+    datasets:[
+      {label:'Current',data:[88,85,82,78,75,30,20,25,15,20],backgroundColor:'rgba(108,99,255,0.15)',borderColor:'#6c63ff',pointBackgroundColor:'#6c63ff',borderWidth:2},
+      {label:'Target 2028',data:[90,92,85,90,90,80,70,75,75,65],backgroundColor:'rgba(78,205,196,0.1)',borderColor:'#4ecdc4',pointBackgroundColor:'#4ecdc4',borderWidth:2,borderDash:[5,5]},
+    ]
+  },options:{responsive:true,maintainAspectRatio:true,scales:{r:{grid:{color:gridColor},ticks:{display:false},pointLabels:{color:textColor,font:{size:10}}}},plugins:{legend:{labels:{color:textColor,font:{size:11}}}}}});
+
+  // TREND CHARTS
+  const years=['2026','2027','2028','2029','2030','2031','2032','2033','2034','2035'];
+  const mkOpts=(color)=>({responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{grid:{color:gridColor},ticks:{color:textColor}},y:{grid:{color:gridColor},ticks:{color:textColor}}}});
+
+  charts.t1=new Chart(document.getElementById('trendChart1').getContext('2d'),{type:'line',data:{labels:years,datasets:[{label:'AI Learning Jobs',data:[100,130,175,220,270,330,390,450,510,580],borderColor:'#6c63ff',backgroundColor:'rgba(108,99,255,0.1)',fill:true,tension:0.4}]},options:mkOpts('#6c63ff')});
+  charts.t2=new Chart(document.getElementById('trendChart2').getContext('2d'),{type:'line',data:{labels:years,datasets:[{label:'Market $B',data:[2.1,2.8,3.7,4.8,6.1,7.5,9.0,10.5,11.8,13.2],borderColor:'#4ecdc4',backgroundColor:'rgba(78,205,196,0.1)',fill:true,tension:0.4}]},options:mkOpts('#4ecdc4')});
+  charts.t3=new Chart(document.getElementById('trendChart3').getContext('2d'),{type:'bar',data:{labels:years,datasets:[{label:'Demand Index',data:[65,72,80,88,94,97,98,98,99,99],backgroundColor:'rgba(255,209,102,0.6)',borderColor:'#ffd166',borderWidth:1}]},options:mkOpts('#ffd166')});
+  charts.t4=new Chart(document.getElementById('trendChart4').getContext('2d'),{type:'line',data:{labels:years,datasets:[{label:'DAP Market $B',data:[1.2,1.8,2.6,3.5,5.0,6.8,8.5,10.2,11.5,12.8],borderColor:'#ff6b9d',backgroundColor:'rgba(255,107,157,0.1)',fill:true,tension:0.4}]},options:mkOpts('#ff6b9d')});
+
+  // SN SALARY CHART
+  charts.sn=new Chart(document.getElementById('snSalaryChart').getContext('2d'),{type:'bar',data:{
+    labels:['Phase 0\n(Now)','Phase 1\nFundamentals','Phase 2\nBI Analyst','Phase 3\nAI Platform','Phase 4\nCSA'],
+    datasets:[{label:'Salary Range Low (₹L)',data:[10,14,18,22,26],backgroundColor:'rgba(108,99,255,0.4)',borderColor:'#6c63ff',borderWidth:1},{label:'Salary Range High (₹L)',data:[16,20,28,34,38],backgroundColor:'rgba(78,205,196,0.4)',borderColor:'#4ecdc4',borderWidth:1}]
+  },options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:textColor}}},scales:{x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:9}}},y:{grid:{color:gridColor},ticks:{color:textColor},title:{display:true,text:'LPA (Lakhs)',color:textColor}}}}});
+
+  // DATA CHART
+  charts.data=new Chart(document.getElementById('dataChart').getContext('2d'),{type:'radar',data:{
+    labels:['Excel','SQL','Power BI','Tableau','Python','AI Analytics','Prompt Eng','LMS Analytics','BI Reporting'],
+    datasets:[
+      {label:'Today',data:[45,15,15,10,5,10,20,60,30],backgroundColor:'rgba(108,99,255,0.15)',borderColor:'#6c63ff',pointBackgroundColor:'#6c63ff',borderWidth:2},
+      {label:'Year 2 Target',data:[70,65,80,50,25,55,65,80,75],backgroundColor:'rgba(255,209,102,0.1)',borderColor:'#ffd166',pointBackgroundColor:'#ffd166',borderWidth:2,borderDash:[4,4]},
+    ]
+  },options:{responsive:true,maintainAspectRatio:false,scales:{r:{grid:{color:gridColor},ticks:{display:false},pointLabels:{color:textColor,font:{size:10}}}},plugins:{legend:{labels:{color:textColor}}}}});
+
+  // AI IMPACT CHART
+  charts.ai=new Chart(document.getElementById('aiImpactChart').getContext('2d'),{type:'bar',data:{
+    labels:['Instructional Design','Content Creation','LMS Admin','BA / Analysis','Data Analytics','Change Mgmt','DAP Strategy','AI Learning Arch'],
+    datasets:[
+      {label:'AI Automation Risk %',data:[55,75,60,25,30,15,20,10],backgroundColor:'rgba(239,68,68,0.5)',borderColor:'#ef4444',borderWidth:1},
+      {label:'Human Premium Growth %',data:[35,15,20,85,70,90,80,120],backgroundColor:'rgba(34,197,94,0.5)',borderColor:'#22c55e',borderWidth:1}
+    ]
+  },options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:textColor}}},scales:{x:{grid:{color:gridColor},ticks:{color:textColor,font:{size:10}}},y:{grid:{color:gridColor},ticks:{color:textColor},title:{display:true,text:'Percentage',color:textColor}}}}});
+}
+
+// ─── ROLE CARDS ───
+const roles=[
+  {title:'Product Enablement Manager',sub:'SaaS | Enterprise',rc:'#6c63ff',growth:94,ai:88,salary:92,demand:90,salary_range:'₹18–35 LPA',desc:'Highest alignment with your current skills. Combines LX Design + SaaS product knowledge. Most direct transition path.',certs:['Power BI PL-300','Salesforce Admin','CSM / SAFe'],plan:[['Week 1–2','Map your existing product training work to enablement metrics. Build a portfolio case study.'],['Week 3–4','Salesforce Trailhead — complete "Sales Enablement" trail. 8 hours.'],['Week 5–8','Build a Product Onboarding Playbook using your current company (or mock SaaS co).'],['Week 9–12','Apply to SaaS companies with Enablement Manager roles. Target Freshworks, Zoho, Razorpay.']]},
+  {title:'Customer Education Manager',sub:'SaaS | L&D',rc:'#4ecdc4',growth:90,ai:85,salary:88,demand:91,salary_range:'₹16–30 LPA',desc:'Direct extension of your current work. Companies like HubSpot, Zendesk, Freshworks pay premium for this hybrid role.',certs:['Customer Success Certification','Power BI PL-300','Articulate 360 Advanced'],plan:[['Week 1–2','Audit your existing customer-facing training programs. Quantify completion rates, NPS impact, ticket reduction.'],['Week 3–4','Study Gainsight customer education frameworks. Join CEd Community on Slack.'],['Week 5–8','Build a Customer Education Academy mock-up for a SaaS product. Use Rise 360 + LMS.'],['Week 9–12','Target Customer Education Lead roles. Salary: ₹16–28 LPA.']]},
+  {title:'Digital Adoption Consultant',sub:'DAP | Change',rc:'#ffd166',growth:92,ai:82,salary:90,demand:89,salary_range:'₹18–32 LPA',desc:'Fastest growing segment. WalkMe, Pendo, Whatfix all hire ex-L&D people. Your ID skills directly translate to DAP content design.',certs:['Prosci ADKAR','WalkMe Certified','Pendo Certified'],plan:[['Week 1–2','Complete Pendo Academy (free) and WalkMe University (free). Get both certifications.'],['Week 3–4','Study ADKAR model deeply. Read Prosci materials. Plan for Prosci Change Practitioner cert.'],['Week 5–8','Build a Digital Adoption Strategy document for a real or mock ERP implementation.'],['Week 9–12','Target DAP Consultant roles at WalkMe, Whatfix, or consulting firms.']]},
+  {title:'ServiceNow Business Analyst',sub:'Enterprise | ITSM',rc:'#ff6b9d',growth:91,ai:80,salary:91,demand:92,salary_range:'₹20–36 LPA',desc:'High demand, great salary in India. Your BA skills + SN platform knowledge = ₹25+ LPA realistically within 18 months.',certs:['ServiceNow CSA','SN Micro-cert BA','Power BI PL-300'],plan:[['Week 1–2','Create your free PDI at developer.servicenow.com. Complete "ServiceNow Fundamentals" on Now Learning.'],['Week 3–4','Study ITSM concepts: Incidents, Problems, Changes, CMDB. Take free SN Fundamentals micro-cert.'],['Week 5–8','Practice on your PDI: configure forms, workflows. Build a mock IT helpdesk application.'],['Week 9–12','Pass CSA exam. Apply for SN BA roles at TCS, Infosys, Accenture, IBM.']]},
+  {title:'Salesforce Business Analyst',sub:'CRM | SaaS',rc:'#22c55e',growth:89,ai:82,salary:88,demand:90,salary_range:'₹18–32 LPA',desc:'160,000+ Salesforce jobs in India. Trailhead is free. Admin + BA = premium role. Customer Success path leverages your education background.',certs:['Salesforce Admin (ADM-201)','Salesforce BA','Power BI PL-300'],plan:[['Week 1–4','Start Salesforce Trailhead. Aim for Ranger rank (free). Focus: Admin Beginner trail.'],['Week 5–8','Build flows, reports, dashboards on your free Salesforce Developer org.'],['Week 9–10','Pass Salesforce Admin exam (₹16,000). Immediately pivot to BA trail.'],['Week 11–12','Apply for SF Admin/BA roles. Target product companies, not just IT services.']]},
+  {title:'Learning Technology Consultant',sub:'EdTech | Enterprise',rc:'#a78bfa',growth:85,ai:75,salary:82,demand:84,salary_range:'₹16–28 LPA',desc:'Natural next step. Your LMS + xAPI + Storyline skills are immediately valuable. Layer in AI tools for premium positioning.',certs:['Power BI PL-300','xAPI Expert','AI for Learning (DeepLearning.AI)'],plan:[['Week 1–2','Document all your LMS implementations as case studies with measurable outcomes.'],['Week 3–4','Learn xAPI specification deeply. Build sample statements and LRS connections.'],['Week 5–8','Add AI tools: use Claude/GPT for content, Synthesia for video, Canva AI.'],['Week 9–12','Target Learning Technology Consultant roles at consulting firms and LMS vendors.']]},
+  {title:'Business Analyst — Enterprise',sub:'General | SaaS',rc:'#fb923c',growth:87,ai:76,salary:85,demand:88,salary_range:'₹16–28 LPA',desc:'ECBA is your fastest credential. Your TNA experience IS business analysis — reframe it using BABOK vocabulary.',certs:['ECBA','CBAP (2028)','Agile BA'],plan:[['Week 1–2','Read BABOK v3 — focus on chapters 4 (Requirements Analysis) and 8 (Solution Evaluation).'],['Week 3–4','Apply for ECBA exam. Prerequisites: IIBA membership + 21 hours of PD.'],['Week 5–8','Create BA artifacts from your existing work: process maps, user stories, requirement docs.'],['Week 9–12','Pass ECBA. Apply for BA roles. Salary: ₹12–18 LPA initially, ₹20+ with CBAP.']]},
+  {title:'Change Management Consultant',sub:'Org Change | DAP',rc:'#4ecdc4',growth:86,ai:88,salary:84,demand:83,salary_range:'₹16–30 LPA',desc:'Most AI-resistant role on this list. Human change is the hardest problem. ADKAR + your L&D background = immediate credibility.',certs:['Prosci ADKAR','Prosci Change Practitioner','Power BI PL-300'],plan:[['Week 1–2','Study ADKAR model. Free Prosci ADKAR Primer available online.'],['Week 3–4','Map your training programs to change management phases. Reframe your work in Prosci language.'],['Week 5–8','Get Prosci Change Management Practitioner certification (₹45,000 but ROI is very high).'],['Week 9–12','Target organizational change roles at Big 4 consulting, IBM, Accenture, or large enterprises.']]},
+  {title:'L&D Analytics Specialist',sub:'Analytics | Insights',rc:'#60a5fa',growth:88,ai:72,salary:83,demand:86,salary_range:'₹14–26 LPA',desc:'Rare profile — L&D expertise + data skills. Power BI + xAPI + LMS analytics = ₹20+ LPA in analytics-focused orgs.',certs:['Power BI PL-300','xAPI Certificate','SQL (Mode Analytics)'],plan:[['Week 1–2','Start Mode Analytics SQL school (free). Complete beginner and intermediate tracks.'],['Week 3–4','Connect your current LMS to a Power BI demo. Build 3 L&D dashboards.'],['Week 5–8','Complete PL-300 prep on Microsoft Learn. Book and pass the exam.'],['Week 9–12','Build a GitHub portfolio with L&D Analytics dashboards. Apply for analytics roles in HR tech.']]},
+  {title:'AI Business Process Analyst',sub:'AI | Process',rc:'#a78bfa',growth:96,ai:90,salary:93,demand:94,salary_range:'₹22–40 LPA',desc:'Highest salary ceiling on this list. ServiceNow AI Business Process Analyst cert is directly targetable. Growing 40% YoY.',certs:['SN AI Business Process Analyst','Power BI PL-300','Prompt Engineering (DeepLearning.AI)'],plan:[['Week 1–3','Complete ServiceNow Fundamentals + ITSM + AI overview on Now Learning (all free).'],['Week 4–6','Study AI Business Process Analysis frameworks. How LLMs change workflows.'],['Week 7–9','Build a portfolio project: map a business process, identify AI intervention points, redesign.'],['Week 10–12','Earn SN AI Business Process Analyst certification. Apply for roles at SN partner firms.']]},
+];
+
+function renderRoles(){
+  const c=document.getElementById('roleCards');
+  c.innerHTML='';
+  roles.forEach((r,i)=>{
+    const div=document.createElement('div');
+    div.className='role-card';
+    div.style.setProperty('--rc',r.rc);
+    div.innerHTML=`
+      <div class="role-title">${i+1}. ${r.title}</div>
+      <div class="role-subtitle">${r.sub} · ${r.salary_range}</div>
+      <div class="role-scores">
+        <div class="rs"><div class="rs-val">${r.growth}</div><div class="rs-label">Growth</div></div>
+        <div class="rs"><div class="rs-val">${r.ai}</div><div class="rs-label">AI-Resist</div></div>
+        <div class="rs"><div class="rs-val">${r.salary}</div><div class="rs-label">Salary</div></div>
+        <div class="rs"><div class="rs-val">${r.demand}</div><div class="rs-label">Demand</div></div>
+      </div>
+      <p style="font-size:0.82rem;color:var(--text2);margin-top:0.75rem;">${r.desc}</p>
+      <div class="role-certs" style="display:flex;gap:0.4rem;flex-wrap:wrap;margin-top:0.75rem;">${r.certs.map(c=>`<span class="tag tag-priority">${c}</span>`).join('')}</div>
+      <button class="role-action" onclick="openRoleModal(${i})">Deep dive into this role ↗</button>`;
+    c.appendChild(div);
+  });
+}
+
+function openRoleModal(i){
+  const r=roles[i];
+  const planHtml=r.plan.map(([w,t])=>`<div class="week-plan-item"><div class="week-plan-label">${w}</div><div class="week-plan-content">${t}</div></div>`).join('');
+  document.getElementById('modalContent').innerHTML=`
+    <div class="modal-title">${r.title}</div>
+    <div class="modal-sub" style="color:var(--rc,var(--accent))">${r.sub} · ${r.salary_range}</div>
+    <p style="font-size:0.9rem;color:var(--text2);margin-bottom:1rem;">${r.desc}</p>
+    <div style="display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.5rem;">
+      <span class="meta-chip">Growth <span>${r.growth}/100</span></span>
+      <span class="meta-chip">AI Resistance <span>${r.ai}/100</span></span>
+      <span class="meta-chip">Salary Score <span>${r.salary}/100</span></span>
+      <span class="meta-chip">Demand Score <span>${r.demand}/100</span></span>
+    </div>
+    <h4 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.5rem;">Key Certifications</h4>
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap;margin-bottom:1.5rem;">${r.certs.map(c=>`<span class="tag tag-build">${c}</span>`).join('')}</div>
+    <h4 style="font-family:'Syne',sans-serif;font-weight:700;margin-bottom:0.75rem;">📅 12-Week Study Plan</h4>
+    <div class="week-plan">${planHtml}</div>`;
+  document.getElementById('roleModal').style.display='flex';
+  document.getElementById('roleModal').classList.add('open');
+}
+
+function closeModal(){
+  document.getElementById('roleModal').classList.remove('open');
+  setTimeout(()=>document.getElementById('roleModal').style.display='none',300);
+}
+document.getElementById('roleModal').addEventListener('click',function(e){if(e.target===this)closeModal();});
+
+// ─── PHASES ───
+function renderPhases(containerId, phases){
+  const c=document.getElementById(containerId);
+  if(!c) return;
+  c.innerHTML='';
+  phases.forEach((p,i)=>{
+    const div=document.createElement('div');
+    div.className='phase-item';
+    const tagsHtml=(p.tags||[]).map(t=>`<span class="meta-chip">${t}</span>`).join('');
+    const impactHtml=(p.impacts||[]).map(imp=>`<span class="meta-chip">${imp.k}: <span>${imp.v}</span></span>`).join('');
+    div.innerHTML=`
+      <div class="phase-dot"></div>
+      <div class="phase-label">PHASE ${i+1}</div>
+      <div class="phase-title">${p.title}</div>
+      <p style="font-size:0.83rem;color:var(--text2);">${p.desc}</p>
+      <div class="phase-meta">${tagsHtml}${impactHtml}</div>`;
+    c.appendChild(div);
+  });
+}
+
+const snPhases=[
+  {title:'ServiceNow Fundamentals + ITSM',desc:'Start with Now Learning (free). Get your PDI (free developer instance). Complete Fundamentals micro-cert. Learn ITSM: Incidents, Problems, Changes, CMDB, Catalog. 40 hours total.',tags:['Free','Now Learning','40 hrs'],impacts:[{k:'Salary',v:'₹14–20 LPA'},{k:'ROI',v:'Very High'},{k:'Effort',v:'4–6 weeks'}]},
+  {title:'ServiceNow AI Business Process Analyst',desc:'Signature certification for your profile. Learn how AI integrates into workflows, process automation, Now Assist. Directly applicable to enterprise transformation roles.',tags:['Paid cert','High Priority'],impacts:[{k:'Salary',v:'₹20–32 LPA'},{k:'ROI',v:'Exceptional'},{k:'Effort',v:'8–10 weeks'}]},
+  {title:'ServiceNow AI Platform Owner',desc:'Advanced understanding of Now Platform AI capabilities, governance, model management. Positions you for strategic AI enablement roles in enterprises running ServiceNow.',tags:['Advanced'],impacts:[{k:'Salary',v:'₹28–38 LPA'},{k:'ROI',v:'High'},{k:'Effort',v:'12–16 weeks'}]},
+  {title:'Certified System Administrator (CSA)',desc:'The core platform credential. Required for most technical SN roles. Not required for BA roles, but adds significant credibility and salary power. Take after Phase 2.',tags:['Exam ₹16,000','Global cert'],impacts:[{k:'Salary',v:'+₹3–8 LPA'},{k:'ROI',v:'High'},{k:'Effort',v:'10–14 weeks'}]},
+];
+
+const sfPhases=[
+  {title:'Salesforce Trailhead + Ranger Rank',desc:'Start free on trailhead.salesforce.com. Aim for Ranger rank — 100,000 points. Builds comprehensive Salesforce understanding across Sales Cloud, Service Cloud, Flows. Evenings, self-paced.',tags:['100% Free','Self-paced','Gamified'],impacts:[{k:'Timeline',v:'3–4 months'},{k:'ROI',v:'High'}]},
+  {title:'Salesforce Administrator (ADM-201)',desc:'Core certification. 60 questions, 65% pass score. ₹16,000 exam fee. Immediate ₹2–5 LPA salary uplift. Required for most Salesforce BA roles.',tags:['Exam ₹16,000','High demand'],impacts:[{k:'Salary',v:'₹16–24 LPA'},{k:'Effort',v:'8 weeks dedicated'}]},
+  {title:'Salesforce Business Analyst',desc:'Leverages your existing stakeholder management and requirements gathering skills. BABOK + Salesforce = strong combination. Highly valued in CRM implementations.',tags:['BA cert ₹16,000'],impacts:[{k:'Salary',v:'₹22–32 LPA'},{k:'ROI',v:'Very High'},{k:'Timeline',v:'Month 6–9'}]},
+  {title:'Customer Success & Enablement',desc:'Highly aligned with your background. Salesforce Education Cloud + Customer 360 for Training. Design onboarding journeys for Salesforce users. Highest alignment with LX skills.',tags:['Your sweet spot','Unique USP'],impacts:[{k:'Salary',v:'₹18–30 LPA'},{k:'Demand',v:'Growing fast'}]},
+];
+
+const sapPhases=[
+  {title:'SAP Overview + openSAP Courses',desc:'Start with openSAP.com (completely free, excellent quality). Complete "SAP Activate Project Management" and "Introduction to SAP Cloud ERP" — gives foundational vocabulary for enterprise discussions.',tags:['Free — openSAP','4–6 weeks'],impacts:[{k:'Value',v:'Foundation'},{k:'Cost',v:'₹0'}]},
+  {title:'SAP SuccessFactors (HCM / LMS)',desc:'Direct extension of your Workday/Moodle LMS experience. SAP SuccessFactors Learning is enterprise gold. THR92 Associate cert. High demand in HRMS implementation projects.',tags:['Cert ₹35,000','Direct LMS skill'],impacts:[{k:'Salary',v:'₹18–30 LPA'},{k:'ROI',v:'High'},{k:'Effort',v:'8–10 weeks'}]},
+  {title:'SAP Enable Now',desc:'SAP\'s digital adoption tool — directly analogous to WalkMe/Whatfix. Your ID background = premium positioning here. Used in all major SAP implementations. Rare skill combination.',tags:['Rare skill','DAP + SAP'],impacts:[{k:'Salary',v:'₹20–34 LPA'},{k:'Demand',v:'High in SAP shops'}]},
+  {title:'SAP Learning & Adoption Strategy',desc:'Strategic role combining all above. Design enterprise learning strategies for SAP S/4HANA transformations. ₹30+ LPA roles exist for this profile globally.',tags:['Global opportunities','Strategic'],impacts:[{k:'Salary',v:'₹28–45 LPA'},{k:'Horizon',v:'2028+'}]},
+];
+
+const pmPhases=[
+  {title:'Agile / Scrum Fundamentals',desc:'Scrum.org PSM-I or Scrum Alliance CSM. Cheapest, fastest, most immediately applicable. Your L&D projects already run as sprints — you just need the vocabulary and cert.',tags:['PSM-I free exam prep','CSM ₹45,000'],impacts:[{k:'Timeline',v:'4–6 weeks'},{k:'Salary impact',v:'+₹2–4 LPA'},{k:'ROI',v:'Very High'}]},
+  {title:'CAPM (Project Management Foundation)',desc:'PMI CAPM is the pre-PMP entry-level cert. 23 hours of PM education required. Sets foundation for PMP. Good for BA+PM dual positioning.',tags:['PMI CAPM $225','60 PDUs annually'],impacts:[{k:'Timeline',v:'3 months'},{k:'Doors opened',v:'Consulting, IT PM'}]},
+  {title:'SAFe Agilist (SA)',desc:'Enterprise Agile at scale. $250 exam. Two-day course. Widely required in large enterprises. Combines well with your ServiceNow and Salesforce transformation work.',tags:['SAFe SA $250','2-day training'],impacts:[{k:'Salary',v:'+₹3–6 LPA'},{k:'Demand',v:'Enterprise mandated'}]},
+  {title:'PMP (Project Management Professional)',desc:'The gold standard. Requires 36+ months PM experience and 35 hours PM education. Target 2027–2028. ₹35–60 LPA roles for PMP+ServiceNow or PMP+Salesforce.',tags:['PMP $555','Gold standard cert'],impacts:[{k:'Salary',v:'₹28–55 LPA'},{k:'Timeline',v:'2027–2028'},{k:'Global mobility',v:'High'}]},
+  {title:'AI Project Management',desc:'Emerging in 2025–2026. Managing AI implementation projects, LLM deployment, AI governance. Layer on top of PMP + ServiceNow AI Platform Owner. Premium niche.',tags:['2027+ focus','Emerging premium'],impacts:[{k:'Salary',v:'₹35–60 LPA'},{k:'Future relevance',v:'Very High'}]},
+];
+
+const baPhases=[
+  {title:'BABOK v3 Study + ECBA',desc:'Read BABOK v3 guide (₹4,000). Apply for ECBA with 21 hours of IIBA professional development. Your TNA experience maps directly to elicitation and requirements analysis knowledge areas.',tags:['ECBA $85 USD','Entry-level BA cert','21hr PD required'],impacts:[{k:'Timeline',v:'6–8 weeks'},{k:'Salary',v:'₹12–18 LPA'},{k:'ROI',v:'Excellent'}]},
+  {title:'Process Mapping + Requirements',desc:'Visio / Lucidchart for BPMN process maps. User stories, use case diagrams, requirements traceability matrix. Practice on your current L&D implementation projects.',tags:['Free: Lucidchart','BPMN 2.0'],impacts:[{k:'Skill value',v:'Core BA'},{k:'Cost',v:'₹0–500'}]},
+  {title:'Workflow Automation + ServiceNow BA',desc:'ServiceNow Business Analysis tracks on Now Learning. Learn to document workflows, define automation requirements, write functional specifications for ITSM processes.',tags:['Free: Now Learning','High salary impact'],impacts:[{k:'Salary',v:'₹20–30 LPA'},{k:'In demand',v:'Very'}]},
+  {title:'CBAP (Certified BA Professional)',desc:'Most recognized senior BA credential. 7,500 hours of BA experience required. 900 hours of BABOK v3 PD. Target 2027–2028 when you have enough enterprise BA experience.',tags:['CBAP $325','Senior BA cert'],impacts:[{k:'Salary',v:'₹25–40 LPA'},{k:'Timeline',v:'2027–2028'}]},
+];
+
+const dataPhases=[
+  {title:'Excel Advanced + SQL Basics',desc:'Mode Analytics SQL School (free — mode.com/sql-tutorial). Excel advanced: Power Query, Power Pivot, VLOOKUP to INDEX/MATCH. Foundation for all analytics work.',tags:['Mode SQL: Free','20 hours total'],impacts:[{k:'Timeline',v:'4–6 weeks'},{k:'Must',v:'Non-negotiable'}]},
+  {title:'Power BI + PL-300 Certification',desc:'Microsoft Learn PL-300 path (free prep). Exam fee ~₹4,500 in India. Highest cross-role impact of any single certification. Build 3 L&D analytics dashboards as portfolio.',tags:['Prep: Free Microsoft Learn','Exam: ₹4,500','PRIORITY #1'],impacts:[{k:'Salary',v:'+₹3–8 LPA'},{k:'6/10 roles need this',v:'true'},{k:'ROI',v:'Exceptional'}]},
+  {title:'Tableau + Advanced Analytics',desc:'Tableau Public (free). Tableau Desktop trial. Build learning analytics dashboards showing course completion trends, skill gap analysis. Tableau + Power BI together = very strong profile.',tags:['Tableau Public: Free','Year 2 focus'],impacts:[{k:'Salary',v:'+₹2–4 LPA'},{k:'Demand',v:'High in analytics orgs'}]},
+  {title:'Python + AI Analytics',desc:'Python for data analysis: Pandas, Matplotlib, basic ML. DeepLearning.AI prompt engineering (free). Kaggle Learn Python (free). Not essential for ₹25–40 LPA goal but adds ceiling.',tags:['Kaggle Learn: Free','Year 3+ focus'],impacts:[{k:'Salary',v:'₹35–50 LPA ceiling'},{k:'Timeline',v:'Year 3'}]},
+];
+
+// ─── YEAR TIMELINE ───
+const yearData=[
+  {year:2026,title:'Foundation Sprint',salary:'₹12–18 LPA',ai:70,certs:['ServiceNow Fundamentals','Power BI PL-300','ECBA'],goals:['Get SN developer instance, complete fundamentals','Pass PL-300 exam by Q3','Apply for ECBA','Complete Salesforce Trailhead Ranger rank'],projects:['L&D Analytics Dashboard in Power BI','ServiceNow Helpdesk Prototype'],position:'Senior L&D + Analytics'},
+  {year:2027,title:'Credentialing Year',salary:'₹18–26 LPA',ai:76,certs:['ServiceNow CSA','Salesforce Admin','Scrum PSM-I','Prosci ADKAR'],goals:['Pass ServiceNow CSA','Pass Salesforce Admin ADM-201','Earn Prosci ADKAR certification','Begin CBAP 7500-hour tracking'],projects:['Salesforce Onboarding Program Design','SN ITSM Process Documentation','Digital Adoption Strategy Report'],position:'Product Enablement / BA hybrid'},
+  {year:2028,title:'Enterprise BA Pivot',salary:'₹24–34 LPA',ai:82,certs:['CBAP','SAFe Agilist','SAP SuccessFactors THR92'],goals:['Pass CBAP exam','Get SAFe SA certified','Begin SAP SuccessFactors track','Python basics on Kaggle'],projects:['AI Learning Architecture for SaaS Client','SAP SuccessFactors LMS Migration Plan','Process Automation ROI Analysis'],position:'Enterprise BA / Learning Technology Consultant'},
+  {year:2029,title:'Strategic Leadership',salary:'₹30–42 LPA',ai:86,certs:['PMP','Salesforce BA','SN AI Business Process Analyst'],goals:['Pass PMP examination','Salesforce BA certification','Lead end-to-end digital transformation project','Build personal brand — LinkedIn, speaking'],projects:['Full Digital Adoption Program (enterprise scale)','AI Process Mapping Initiative','Learning Analytics Center of Excellence design'],position:'Principal Enablement Manager / Lead BA'},
+  {year:2030,title:'AI-First Professional',salary:'₹36–48 LPA',ai:90,certs:['AI Project Management','Power Platform certifications','Advanced Change Management'],goals:['Position as AI-enabled BA/PM','Thought leadership in AI learning design','Consider independent consulting','Global job applications'],projects:['AI Governance Framework for L&D','Autonomous Learning System Design','AI ROI Measurement Framework'],position:'AI Business Transformation Consultant'},
+  {year:2031,title:'Senior Leadership',salary:'₹42–58 LPA',ai:93,certs:['Executive Education (Kellogg / ISB)'],goals:['Director-level target','Team leadership','P&L exposure','Industry conference speaker'],projects:['Enterprise-wide AI Learning Platform','Change Management for AI Adoption (global)'],position:'Director, Learning & Transformation'},
+  {year:2032,title:'Global Executive',salary:'₹50–70 LPA',ai:95,certs:['Board-level certifications'],goals:['VP/Director global opportunity','APAC or global role','Strategic consulting','Advisory board positions'],projects:['Enterprise AI Center of Excellence','Global Learning Function Redesign'],position:'VP Learning Technology / Chief Learning Officer track'},
+  {year:2033,title:'C-Suite Horizon',salary:'₹65–95 LPA',ai:97,certs:['Executive MBA or specialized'],goals:['CLO / VP target','Board advisory roles','Industry influence'],projects:['Organization-wide AI Transformation Program'],position:'Chief Learning Officer / VP Digital Transformation'},
+  {year:2034,title:'Industry Authority',salary:'₹80–120 LPA',ai:98,certs:['Industry accolades'],goals:['Recognized industry expert','Publishing / speaking globally','Investment in EdTech startups'],projects:['Global AI Learning Framework (published)'],position:'CLO / CDTO / Independent Consultant'},
+  {year:2035,title:'Legacy Phase',salary:'₹100–150+ LPA',ai:99,certs:['Honorary / Advisory'],goals:['Board positions','Startup founding / advisory','Global impact in future of work'],projects:['AI Learning Ecosystem (at scale)'],position:'CLO / Founder / Board Advisor'},
+];
+
+function renderTimeline(){
+  const c=document.getElementById('yearTimeline');
+  c.innerHTML='';
+  yearData.forEach(y=>{
+    const div=document.createElement('div');
+    div.className='year-card';
+    div.setAttribute('data-year',y.year);
+    div.innerHTML=`
+      <div class="year-badge">${y.year}</div>
+      <div class="year-title">${y.title}</div>
+      <div class="year-cols">
+        <div class="year-col"><h5>Goals</h5><ul>${y.goals.map(g=>`<li>${g}</li>`).join('')}</ul></div>
+        <div class="year-col"><h5>Certifications</h5><ul>${y.certs.map(c=>`<li>${c}</li>`).join('')}</ul></div>
+        <div class="year-col"><h5>Projects</h5><ul>${y.projects.map(p=>`<li>${p}</li>`).join('')}</ul></div>
+        <div class="year-col"><h5>Position</h5><p style="font-size:0.85rem;color:var(--text)">${y.position}</p><div class="salary-badge">${y.salary}</div><div style="margin-top:0.5rem;font-size:0.78rem;color:var(--text2)">AI Readiness: <span style="color:var(--accent)">${y.ai}/100</span></div></div>
+      </div>`;
+    c.appendChild(div);
+  });
+}
+
+// ─── PORTFOLIO ───
+const projects=[
+  {num:'P01',title:'L&D Analytics Power BI Dashboard',domain:'Power BI + LMS',problem:'No visibility into learning program effectiveness — just completion rates.',solution:'Power BI dashboard connecting LMS data (xAPI/SCORM) to show correlation between training completion and business KPIs.',tools:'Power BI, SQL, xAPI, LRS (SCORM Cloud), Excel',deliverables:'5-page interactive dashboard with filters, trend lines, manager views',value:'Proves Power BI PL-300 skills + LD analytics expertise. Rare, hirable portfolio piece.'},
+  {num:'P02',title:'ServiceNow ITSM Training Program',domain:'ServiceNow + LX Design',problem:'Enterprise IT team has low ServiceNow adoption after go-live. Ticket misrouting, low self-service usage.',solution:'Design a blended learning program using ServiceNow Now Learning API + custom Rise 360 modules for ITSM workflow training.',tools:'ServiceNow (PDI), Rise 360, Power BI for analytics',deliverables:'6-module curriculum, adoption metrics dashboard, manager toolkit',value:'Combines your LD + SN platform skills. Perfect for SN BA or Digital Adoption roles.'},
+  {num:'P03',title:'Salesforce Onboarding Journey Map',domain:'Salesforce + Customer Education',problem:'New Salesforce users at a SaaS company have 40% drop-off in first 30 days.',solution:'Design a Customer Education program using Trailhead + in-app guidance + live Q&As. Track adoption with Salesforce reports.',tools:'Salesforce Trailhead, Articulate Rise, Salesforce Reporting',deliverables:'30-60-90 day journey map, resource library, success metrics',value:'Directly positions you for Customer Education Manager or Salesforce BA roles.'},
+  {num:'P04',title:'Digital Adoption Strategy: ERP Implementation',domain:'DAP + Change Management',problem:'Large enterprise launching SAP S/4HANA. 3,000 users. No DAP or change management plan.',solution:'Design comprehensive digital adoption strategy using WalkMe (or mock). ADKAR change plan. Role-based learning paths.',tools:'WalkMe (or Pendo trial), Lucidchart, Excel, Power BI',deliverables:'ADKAR impact assessment, role-based training matrix, DAP implementation guide',value:'Proves Change Management + DAP + BA skills simultaneously.'},
+  {num:'P05',title:'AI-Powered Learning Needs Analysis',domain:'AI + LD + BA',problem:'Manual training needs analysis takes 6 weeks. Data sits in silos. No predictive insights.',solution:'Design an AI-augmented TNA process using prompt engineering, survey automation, and Power BI analytics dashboard.',tools:'ChatGPT/Claude API, Power BI, Excel, SurveyMonkey',deliverables:'AI-assisted TNA framework, automated report template, 3 sample analyses',value:'Shows AI fluency + your core TNA expertise. Highly differentiated portfolio piece.'},
+  {num:'P06',title:'Business Process Documentation: ITSM Workflows',domain:'BA + ServiceNow + Process',problem:'No documented as-is state of IT service processes. Shadow workflows causing errors and inefficiency.',solution:'Conduct stakeholder interviews, document current BPMN processes, identify automation gaps, propose future-state design.',tools:'Lucidchart (BPMN), Confluence, ServiceNow Process Flow Designer',deliverables:'As-is/to-be process maps, gap analysis, automation ROI estimate',value:'Core BA portfolio piece. Required evidence for CBAP application.'},
+  {num:'P07',title:'SAP SuccessFactors LMS Migration Plan',domain:'SAP + LMS + PM',problem:'Company migrating from Moodle to SAP SuccessFactors Learning. No migration plan or content strategy.',solution:'Develop LMS migration project plan, content audit, metadata schema, testing plan, go-live checklist.',tools:'SAP SuccessFactors (trial), Excel, MS Project/Smartsheet',deliverables:'Migration playbook, content audit report, go-live checklist, training plan for admins',value:'Shows SAP LMS expertise + project management skills. Rare combination.'},
+  {num:'P08',title:'Customer Education Academy Design',domain:'Customer Education + SaaS',problem:'SaaS company\'s customers are churning at 35% because they don\'t know how to use advanced features.',solution:'Design a Customer Education Academy: tiered certification program, video library, community forum integration, success metrics.',tools:'Rise 360, Salesforce (for tracking), Power BI (for analytics)',deliverables:'Academy blueprint, 3 sample modules, ROI calculator showing churn reduction',value:'Perfect evidence for Customer Education Manager roles at SaaS companies.'},
+  {num:'P09',title:'Agile Learning Sprint Framework',domain:'PM + L&D + Agile',problem:'L&D team is using waterfall approach — projects take 6 months, content is outdated on release.',solution:'Design and implement an Agile learning design framework using 2-week sprints, minimum viable products, iterative feedback.',tools:'Jira or Trello, Confluence, Articulate Review',deliverables:'Sprint template, velocity tracker, 2 case studies showing time reduction',value:'Shows Agile + PM + LD skills. Positions you for Learning Operations or PM roles.'},
+  {num:'P10',title:'SQL-Based Learning Analytics Report',domain:'SQL + Analytics',problem:'LMS exports massive CSVs. No way to analyze trends, identify at-risk learners, or prove training ROI.',solution:'Build SQL queries to extract, clean, and analyze LMS data. Create automated reports showing key L&D metrics.',tools:'Mode Analytics (free), SQL, CSV from LMS',deliverables:'10 reusable SQL queries, 3 automated reports, data dictionary',value:'Proves SQL skills in a context relevant to L&D roles. GitHub portfolio-ready.'},
+  {num:'P11',title:'Change Readiness Assessment Tool',domain:'Change Management + Analytics',problem:'Organization has no structured way to assess employee readiness for digital transformation.',solution:'Build a Change Readiness Survey + Power BI dashboard. Map ADKAR stages to survey responses. Provide actionable intervention recommendations.',tools:'Power BI, Forms/SurveyMonkey, Excel, ADKAR framework',deliverables:'Survey instrument, Power BI dashboard, intervention playbook',value:'Shows Change Management + Analytics combination. Valuable for consulting roles.'},
+  {num:'P12',title:'AI Learning Strategy Whitepaper',domain:'AI + Strategy + Thought Leadership',problem:'L&D leaders need guidance on how to integrate generative AI without replacing human learning designers.',solution:'Research, write, and publish a whitepaper: "AI-Augmented Learning Design: A Practitioner\'s Framework".',tools:'Research (Gartner/McKinsey), Claude AI, Canva, LinkedIn',deliverables:'2,500-word whitepaper, LinkedIn article series, slide deck version',value:'Establishes thought leadership. Gets noticed by recruiters and senior leaders.'},
+];
+
+function renderPortfolio(){
+  const c=document.getElementById('portfolioProjects');
+  c.innerHTML='';
+  projects.forEach(p=>{
+    const div=document.createElement('div');
+    div.className='project-card';
+    div.innerHTML=`
+      <div class="proj-num">${p.num}</div>
+      <div class="proj-title">${p.title}</div>
+      <div class="proj-problem">${p.problem}</div>
+      <p style="font-size:0.85rem;color:var(--text2);"><strong style="color:var(--text)">Solution:</strong> ${p.solution}</p>
+      <div class="proj-row">
+        <div class="proj-item"><h5>Domain</h5><p>${p.domain}</p></div>
+        <div class="proj-item"><h5>Tools</h5><p>${p.tools}</p></div>
+        <div class="proj-item"><h5>Deliverables</h5><p>${p.deliverables}</p></div>
+      </div>
+      <div class="proj-value">💼 Portfolio Value: ${p.value}</div>`;
+    c.appendChild(div);
+  });
+}
+
+// ─── RESOURCES ───
+const domains=['All','Power BI','ServiceNow','Salesforce','SAP','BA','PM','AI','DAP','Change Mgmt','SQL','L&D'];
+const resources=[
+  // POWER BI
+  {name:'Microsoft Learn PL-300 Path',domain:'Power BI',cost:'Free',time:'40 hrs',type:'free',must:true,desc:'Official Microsoft prep for PL-300 exam. Data visualizations, DAX, Power Query. Structured and excellent.',link:'https://learn.microsoft.com/en-us/certifications/power-bi-data-analyst'},
+  {name:'Guy in a Cube (YouTube)',domain:'Power BI',cost:'Free',time:'Self-paced',type:'free',must:false,desc:'Best Power BI YouTube channel. Practical, weekly content. Adam and Patrick are industry experts.',link:'https://www.youtube.com/@GuyInACube'},
+  {name:'SQLBI — DAX Deep Dive',domain:'Power BI',cost:'Free/Paid',time:'20–40 hrs',type:'free',must:false,desc:'Advanced DAX from the world\'s top DAX experts. Free articles + paid courses. Essential for intermediate+.',link:'https://www.sqlbi.com'},
+  {name:'Udemy: Microsoft Power BI — The Complete Guide',domain:'Power BI',cost:'₹499–699',time:'25 hrs',type:'paid',must:false,desc:'Best-rated Udemy Power BI course. Buy on sale (always on sale). Covers everything for PL-300.',link:'https://www.udemy.com'},
+
+  // SERVICENOW
+  {name:'ServiceNow Now Learning (Free)',domain:'ServiceNow',cost:'Free',time:'40+ hrs',type:'free',must:true,desc:'Official ServiceNow learning platform. Get your free PDI at developer.servicenow.com. Micro-certifications included.',link:'https://nowlearning.servicenow.com'},
+  {name:'ServiceNow Developer Portal',domain:'ServiceNow',cost:'Free',time:'Ongoing',type:'free',must:true,desc:'Free personal developer instance (PDI). Practice everything hands-on. Community + documentation.',link:'https://developer.servicenow.com'},
+  {name:'ServiceNow Community',domain:'ServiceNow',cost:'Free',time:'Ongoing',type:'free',must:false,desc:'Official community forum. Q&A, career advice, certification discussions. Essential for SN practitioners.',link:'https://www.servicenow.com/community'},
+  {name:'Udemy: ServiceNow CSA Complete Course',domain:'ServiceNow',cost:'₹499–699',time:'20 hrs',type:'paid',must:false,desc:'Popular CSA exam prep. Covers all exam topics. Buy during Udemy sales for best value.',link:'https://www.udemy.com'},
+
+  // SALESFORCE
+  {name:'Salesforce Trailhead (Free)',domain:'Salesforce',cost:'Free',time:'Self-paced',type:'free',must:true,desc:'100% free, gamified, employer-verified. The gold standard of free enterprise certification prep. Start immediately.',link:'https://trailhead.salesforce.com'},
+  {name:'Salesforce Developer Org',domain:'Salesforce',cost:'Free',time:'Ongoing',type:'free',must:true,desc:'Free full Salesforce developer org. Practice all features. Build portfolio projects. Sign up at developer.salesforce.com.',link:'https://developer.salesforce.com'},
+  {name:'Trailblazer Community',domain:'Salesforce',cost:'Free',time:'Ongoing',type:'free',must:false,desc:'Salesforce\'s massive community. Job board, user groups, study groups for certifications. Very active in India.',link:'https://trailblazer.salesforce.com/community/s'},
+  {name:'Focus on Force',domain:'Salesforce',cost:'$30–50 USD',time:'15 hrs',type:'paid',must:false,desc:'Best practice exams for Salesforce certs. High-quality questions, explanations. Worth it for ADM-201.',link:'https://focusonforce.com'},
+
+  // SAP
+  {name:'openSAP (Free)',domain:'SAP',cost:'Free',time:'Varies',type:'free',must:true,desc:'Official free SAP learning platform. Excellent courses on SAP S/4HANA, SuccessFactors, Enable Now. High quality.',link:'https://open.sap.com'},
+  {name:'SAP Learning Hub',domain:'SAP',cost:'Subscription',time:'Structured',type:'paid',must:false,desc:'Official SAP training and certification prep. Expensive but comprehensive. Check if employer reimburses.',link:'https://training.sap.com/learninghub'},
+
+  // BUSINESS ANALYSIS
+  {name:'IIBA ECBA Exam Prep (IIBA.org)',domain:'BA',cost:'$85 exam + $95 membership',time:'21 hrs PD required',type:'paid',must:true,desc:'Entry-level BA certification. Prerequisites minimal. Your TNA/stakeholder work directly qualifies. Apply immediately.',link:'https://www.iiba.org/certifications/ecba'},
+  {name:'BABOK v3 Guide',domain:'BA',cost:'$79 digital',time:'400 pages',type:'paid',must:true,desc:'The BA bible. Read chapters 4 (Requirements Analysis), 6 (Strategy Analysis), 8 (Solution Evaluation) first.',link:'https://www.iiba.org/standards-and-resources/babok'},
+  {name:'BusinessAnalystMentor.com',domain:'BA',cost:'Free',time:'Self-paced',type:'free',must:false,desc:'Practical BA tutorials, templates, and CBAP prep. Free resources for requirements, process mapping, user stories.',link:'https://www.businessanalystmentor.com'},
+  {name:'Lucidchart (BPMN Process Mapping)',domain:'BA',cost:'Free tier',time:'Ongoing',type:'free',must:false,desc:'Best free diagramming tool for BPMN process maps. Drag-and-drop. Free tier is sufficient for portfolio projects.',link:'https://lucidchart.com'},
+
+  // PROJECT MANAGEMENT
+  {name:'PMI CAPM Exam Prep — PMI.org',domain:'PM',cost:'$225 exam (PMI member)',time:'23 hrs education',type:'paid',must:false,desc:'Entry-level PMI certification. 23 hours of PM education required (online courses count). Good PMP prerequisite.',link:'https://www.pmi.org/certifications/certified-associate-capm'},
+  {name:'Scrum.org PSM-I',domain:'PM',cost:'$150 exam',time:'20 hrs prep',type:'paid',must:true,desc:'Professional Scrum Master I. No mandatory training. Study free Scrum Guide at scrum.org + practice tests. Best value Agile cert.',link:'https://www.scrum.org/assessments/professional-scrum-master-i-certification'},
+  {name:'Coursera: Google Project Management Certificate',domain:'PM',cost:'Free (audit) / ₹2000/mo',time:'6 months',type:'free',must:false,desc:'Comprehensive PM fundamentals. Includes Agile. Free to audit. Google certificate adds credibility.',link:'https://www.coursera.org/professional-certificates/google-project-management'},
+
+  // AI & PROMPT ENGINEERING
+  {name:'DeepLearning.AI: Prompt Engineering (Free)',domain:'AI',cost:'Free',time:'1–2 hrs',type:'free',must:true,desc:'Andrew Ng + OpenAI. Best intro to prompt engineering for professionals. 2-hour course. Start today.',link:'https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers'},
+  {name:'DeepLearning.AI: AI for Everyone',domain:'AI',cost:'Free',time:'6 hrs',type:'free',must:true,desc:'Non-technical AI literacy course. Perfect for positioning yourself as AI-aware L&D/BA professional. Coursera/free.',link:'https://www.deeplearning.ai/courses/ai-for-everyone'},
+  {name:'Google AI Essentials (Coursera)',domain:'AI',cost:'Free to audit',time:'10 hrs',type:'free',must:false,desc:'Google\'s practical AI skills course. Covers Gemini, AI tools for productivity, responsible AI. Certificate earned.',link:'https://www.coursera.org/learn/google-ai-essentials'},
+  {name:'Kaggle AI Intro Courses',domain:'AI',cost:'Free',time:'Varies',type:'free',must:false,desc:'Free hands-on ML, Python, SQL, and AI courses on Kaggle. Earn completion certificates. Good for Python basics.',link:'https://www.kaggle.com/learn'},
+
+  // DAP
+  {name:'Pendo Academy (Free)',domain:'DAP',cost:'Free',time:'5–8 hrs',type:'free',must:true,desc:'Official Pendo certification. Free. Covers DAP principles, in-app guidance design, analytics. Directly certifiable.',link:'https://academy.pendo.io'},
+  {name:'WalkMe University (Free)',domain:'DAP',cost:'Free',time:'10–15 hrs',type:'free',must:true,desc:'WalkMe\'s free learning platform. DAP strategy, implementation, and certification. Highly employer-recognized.',link:'https://university.walkme.com'},
+  {name:'Whatfix Academy (Free)',domain:'DAP',cost:'Free',time:'5–10 hrs',type:'free',must:false,desc:'Whatfix\'s free certification program. Covers DAP concepts, implementation strategies. Adds to your DAP credential stack.',link:'https://academy.whatfix.com'},
+
+  // CHANGE MANAGEMENT
+  {name:'Prosci ADKAR Free Primer',domain:'Change Mgmt',cost:'Free',time:'2 hrs',type:'free',must:true,desc:'Free ADKAR primer from Prosci. Excellent introduction to change management framework. Read before buying any course.',link:'https://www.prosci.com/resources/articles/adkar-model'},
+  {name:'Prosci Change Management Practitioner',domain:'Change Mgmt',cost:'₹45,000+',time:'3 days',type:'paid',must:false,desc:'World-leading change management certification. High ROI for consulting roles. Employer may sponsor.',link:'https://www.prosci.com/training/programs'},
+
+  // SQL
+  {name:'Mode Analytics SQL Tutorial (Free)',domain:'SQL',cost:'Free',time:'15–20 hrs',type:'free',must:true,desc:'Best free SQL course for data analysts. Beginner to advanced. Real database practice. No setup required.',link:'https://mode.com/sql-tutorial'},
+  {name:'SQLZoo (Free)',domain:'SQL',cost:'Free',time:'10 hrs',type:'free',must:false,desc:'Interactive SQL practice. Browser-based. Good for supplementing Mode Analytics. Cover JOINs and aggregations.',link:'https://sqlzoo.net'},
+
+  // L&D
+  {name:'ATD (Association for Talent Development)',domain:'L&D',cost:'Membership',time:'Ongoing',type:'paid',must:false,desc:'Leading L&D professional association. Research, templates, CPTD certification, job board. Consider membership.',link:'https://www.td.org'},
+  {name:'eLearning Industry (Free Articles)',domain:'L&D',cost:'Free',time:'Ongoing',type:'free',must:false,desc:'Best free L&D content hub. Trends, tool reviews, case studies. Subscribe to newsletter. Great for staying current.',link:'https://elearningindustry.com'},
+  {name:'Coursera: Learning How to Learn',domain:'L&D',cost:'Free (audit)',time:'4 weeks',type:'free',must:false,desc:'Foundational meta-learning course. Understand how adults learn — directly useful for your L&D work.',link:'https://www.coursera.org/learn/learning-how-to-learn'},
+];
+
+function renderResources(){
+  // Filters
+  const fb=document.getElementById('resourceFilters');
+  fb.innerHTML='';
+  domains.forEach((d,i)=>{
+    const btn=document.createElement('button');
+    btn.className='filter-btn'+(i===0?' active':'');
+    btn.textContent=d;
+    btn.onclick=()=>{
+      document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      filterResources(d);
+    };
+    fb.appendChild(btn);
+  });
+
+  // Grid
+  const grid=document.getElementById('resourceGrid');
+  grid.innerHTML='';
+  resources.forEach(r=>{
+    const div=document.createElement('div');
+    div.className='resource-card';
+    div.setAttribute('data-domain',r.domain);
+    div.innerHTML=`
+      <div class="res-top">
+        <div class="res-name">${r.name} ${r.must?'<span class="must-badge">MUST-DO FIRST</span>':''}</div>
+        <div class="res-tags"><span class="tag ${r.type==='free'?'tag-free':'tag-paid'}">${r.type.toUpperCase()}</span></div>
+      </div>
+      <div class="res-meta">
+        <div class="res-meta-item">⏱ <span>${r.time}</span></div>
+        <div class="res-meta-item">💰 <span>${r.cost}</span></div>
+        <div class="res-meta-item">📁 ${r.domain}</div>
+      </div>
+      <div class="res-desc">${r.desc}</div>
+      <a class="res-link" href="${r.link}" target="_blank">Visit Resource →</a>`;
+    grid.appendChild(div);
+  });
+}
+
+function filterResources(domain){
+  document.querySelectorAll('.resource-card').forEach(card=>{
+    if(domain==='All'||card.getAttribute('data-domain')===domain){
+      card.removeAttribute('data-hidden');
+    } else {
+      card.setAttribute('data-hidden','true');
+    }
+  });
+}
+
+// ─── YOUTUBE ───
+const ytChannels=[
+  {icon:'📊',name:'Guy in a Cube',sub:'Power BI mastery',link:'https://www.youtube.com/@GuyInACube',desc:'Adam & Patrick — best practical Power BI content. Weekly uploads, very employable skills.'},
+  {icon:'☁️',name:'Salesforce Developers',sub:'Official Salesforce',link:'https://www.youtube.com/@SalesforceDevelopers',desc:'Official channel. Trailhead walkthroughs, new feature demos, Flow tutorials.'},
+  {icon:'🔧',name:'ServiceNow',sub:'Official SN Channel',link:'https://www.youtube.com/@ServiceNow',desc:'Official tutorials, demo environments, release highlights. Supplement Now Learning.'},
+  {icon:'🤖',name:'DeepLearning.AI',sub:'AI for Professionals',link:'https://www.youtube.com/@Deeplearningai',desc:'Andrew Ng\'s channel. AI concepts explained for non-engineers. Essential for AI literacy.'},
+  {icon:'📈',name:'Alex The Analyst',sub:'Data Analytics Career',link:'https://www.youtube.com/@AlexTheAnalyst',desc:'SQL, Excel, Power BI, Tableau, Python. Great career advice for transitioning to analytics.'},
+  {icon:'🗂️',name:'Leila Gharani',sub:'Excel + Power BI',link:'https://www.youtube.com/@LeilaGharani',desc:'Best Excel + Power BI tips channel. Extremely practical. Great for building quick skills.'},
+  {icon:'📋',name:'BA Mentor (Jeremy Aschenbrenner)',sub:'Business Analysis',link:'https://www.youtube.com/@TheBaMentor',desc:'ECBA/CBAP prep, BA career advice, requirements techniques. Excellent for your BA pivot.'},
+  {icon:'🏃',name:'TechWithTim',sub:'Python + Data',link:'https://www.youtube.com/@TechWithTim',desc:'Python fundamentals and data science. Good beginner track if you pursue the Python path in year 3.'},
+  {icon:'🌐',name:'Thinknyx Technologies',sub:'SAP + ServiceNow (Indian)',link:'https://www.youtube.com/@ThinknycTechnologies',desc:'Indian creator. SAP and ServiceNow tutorials in context of Indian enterprise IT. Very relatable.'},
+  {icon:'📚',name:'Learning & Development Hub',sub:'L&D Trends',link:'https://www.youtube.com/@LandDHub',desc:'L&D thought leadership, future of learning, AI in training. Great for staying current.'},
+  {icon:'🔄',name:'Prosci',sub:'Change Management',link:'https://www.youtube.com/@ProsciChangeManagement',desc:'Official Prosci channel. ADKAR explanations, change management case studies.'},
+  {icon:'🛠️',name:'Whatfix',sub:'Digital Adoption',link:'https://www.youtube.com/@Whatfix',desc:'DAP strategy, implementation walkthroughs, customer success stories. Great for DAP portfolio.'},
+];
+
+function renderYouTube(){
+  const c=document.getElementById('youtubeGrid');
+  c.innerHTML='';
+  ytChannels.forEach(y=>{
+    const div=document.createElement('div');
+    div.className='yt-card';
+    div.innerHTML=`<div class="yt-icon">${y.icon}</div><div><div class="yt-name">${y.name}</div><div class="yt-sub">${y.sub}</div><div class="yt-sub" style="margin-top:0.3rem;">${y.desc}</div><a class="yt-link" href="${y.link}" target="_blank">Visit Channel →</a></div>`;
+    c.appendChild(div);
+  });
+}
+
+// ─── COMMUNITY ───
+const communities=[
+  {icon:'💼',name:'LinkedIn L&D Community',desc:'Join "Learning & Development Professionals" group (500K+ members). Post insights weekly. Connect with CLOs and VP L&D.',link:'https://www.linkedin.com/groups/70796'},
+  {icon:'🔵',name:'ServiceNow Community',desc:'Official community. Ask questions, answer others, get visibility before interviews. Join sub-forums for ITSM and AI.',link:'https://www.servicenow.com/community'},
+  {icon:'⭐',name:'Trailblazer Community (Salesforce)',desc:'Massive Salesforce community. Active India chapter. Study groups for ADM-201. Job postings. User group events.',link:'https://trailblazer.salesforce.com'},
+  {icon:'📊',name:'Power BI Community',desc:'Microsoft\'s official Power BI community forum. Active, fast responses. Post your dashboards for feedback.',link:'https://community.powerbi.com'},
+  {icon:'🎓',name:'ATD Community (L&D)',desc:'Association for Talent Development. Professional forum, SIGs, certifications. Best L&D professional network globally.',link:'https://community.td.org'},
+  {icon:'📋',name:'IIBA Community (BA)',desc:'International Institute of Business Analysis community. ECBA/CBAP study groups, job boards, chapter events.',link:'https://community.iiba.org'},
+  {icon:'💬',name:'CEd Community (Customer Education)',desc:'Slack community for Customer Education professionals. 5,000+ members. Job board, AMAs with leaders at HubSpot, Zendesk.',link:'https://www.cedcollective.education/community'},
+  {icon:'🤖',name:'r/learnmachinelearning (Reddit)',desc:'Supportive community for learning ML and AI. Good for Python and AI questions without intimidating experts.',link:'https://www.reddit.com/r/learnmachinelearning'},
+  {icon:'🌟',name:'Women in Tech India (LinkedIn)',desc:'Active Indian community for women in technology. Mentoring, job sharing, salary discussions. Excellent network.',link:'https://www.linkedin.com/groups/2488296'},
+  {icon:'🏃',name:'Scrum Alliance Community',desc:'Agile and Scrum practitioners. Study resources for CSM. Local Agile meetups in Indian cities.',link:'https://www.scrumalliance.org/community'},
+  {icon:'📈',name:'Analytics Vidhya',desc:'India\'s largest data science community. SQL, Python, Power BI tutorials. Great for skill building and networking.',link:'https://www.analyticsvidhya.com'},
+  {icon:'💡',name:'DAP Community (WalkMe/Pendo Users)',desc:'Digital adoption practitioners. Tool-specific tips, DAP strategy discussions, vendor-neutral advice.',link:'https://dap.community'},
+];
+
+function renderCommunity(){
+  const c=document.getElementById('communityGrid');
+  c.innerHTML='';
+  communities.forEach(comm=>{
+    const div=document.createElement('div');
+    div.className='comm-card';
+    div.innerHTML=`<div class="comm-icon">${comm.icon}</div><div class="comm-name">${comm.name}</div><div class="comm-desc">${comm.desc}</div><a class="comm-link" href="${comm.link}" target="_blank">Join Community →</a>`;
+    c.appendChild(div);
+  });
+}
+
+// ─── BOOKS ───
+const books=[
+  {title:'BABOK v3 Guide',author:'IIBA',color:'#6c63ff',reason:'Non-negotiable for ECBA/CBAP. Read chapters 4, 6, 8 first. The BA professional\'s bible.'},
+  {title:'The Lean Startup',author:'Eric Ries',color:'#4ecdc4',reason:'Product thinking, MVP approach, iteration. Changes how you design training and enablement programs.'},
+  {title:'Switch: How to Change When Change Is Hard',author:'Chip & Dan Heath',color:'#ffd166',reason:'Best change management book for practitioners. More practical than ADKAR for day-to-day application.'},
+  {title:'The Art of Business Value',author:'Mark Schwartz',color:'#ff6b9d',reason:'Connects BA work to business outcomes. Essential reading for positioning yourself as a strategic BA.'},
+  {title:'Storytelling with Data',author:'Cole Nussbaumer Knaflic',color:'#22c55e',reason:'Data visualization principles for Power BI and Tableau dashboards. Makes your analytics work genuinely persuasive.'},
+  {title:'The Accelerate',author:'Forsgren, Humble & Kim',color:'#3b82f6',reason:'DevOps/digital transformation research. Quoted in every ServiceNow and Salesforce transformation conversation.'},
+  {title:'AI Superpowers',author:'Kai-Fu Lee',color:'#f97316',reason:'AI impact on jobs — especially relevant for positioning yourself in the AI-augmented professional era.'},
+  {title:'The Design of Everyday Things',author:'Don Norman',color:'#a78bfa',reason:'UX thinking for LX designers. Makes your product training and digital adoption work significantly better.'},
+  {title:'Working in Public',author:'Nadia Eghbal',color:'#60a5fa',reason:'Personal brand and knowledge-sharing in the open. Relevant for LinkedIn content strategy and portfolio building.'},
+  {title:'The Phoenix Project',author:'Gene Kim',color:'#fb923c',reason:'IT operations novel. Understand the ServiceNow world (ITSM, DevOps, IT culture) through narrative. Read before SN interviews.'},
+  {title:'Crucial Conversations',author:'Patterson & Grenny',color:'#4ecdc4',reason:'Stakeholder management for BA and PM roles. Every difficult requirements conversation is a crucial conversation.'},
+  {title:'The Intelligence Trap',author:'David Robson',color:'#6c63ff',reason:'How smart people make avoidable mistakes. Essential for AI era — knowing when NOT to trust AI outputs.'},
+];
+
+function renderBooks(){
+  const c=document.getElementById('booksGrid');
+  c.innerHTML='';
+  books.forEach(b=>{
+    const short=b.title.substring(0,30);
+    const div=document.createElement('div');
+    div.className='book-card';
+    div.innerHTML=`<div class="book-spine" style="--bc:${b.color}">${short}</div><div class="book-info"><div class="book-title">${b.title}</div><div class="book-author">${b.author}</div><div class="book-reason">${b.reason}</div></div>`;
+    c.appendChild(div);
+  });
+}
+
+// ─── TOOLS ───
+const tools=[
+  {icon:'📊',name:'Power BI Desktop',category:'Free',desc:'Download free. Connect to any data source. Build real dashboards. This IS your portfolio tool.',link:'https://powerbi.microsoft.com/downloads'},
+  {icon:'🔧',name:'ServiceNow PDI',category:'Free',desc:'Free personal developer instance. Full ServiceNow environment. Build workflows, configure apps, practice CSA exam scenarios.',link:'https://developer.servicenow.com'},
+  {icon:'☁️',name:'Salesforce Developer Org',category:'Free',desc:'Full free Salesforce environment. Build flows, reports, dashboards. Connect to Trailhead challenges.',link:'https://developer.salesforce.com'},
+  {icon:'📋',name:'Lucidchart',category:'Free Tier',desc:'BPMN process maps, flowcharts, system diagrams. Free tier is sufficient for BA portfolio. Employer-recognized.',link:'https://lucidchart.com'},
+  {icon:'🗄️',name:'Mode Analytics (SQL)',category:'Free',desc:'Browser-based SQL environment. No installation. Best free SQL practice platform. Port of real data.',link:'https://mode.com/sql-tutorial'},
+  {icon:'📈',name:'Tableau Public',category:'Free',desc:'Free Tableau for public dashboards. Build and publish visualizations. Hiring managers can view your work.',link:'https://public.tableau.com'},
+  {icon:'🤖',name:'Claude AI / ChatGPT',category:'Free/Paid',desc:'Use AI for prompt engineering practice, content creation, process documentation. Build a portfolio of AI-assisted work.',link:'https://claude.ai'},
+  {icon:'🎨',name:'Canva Pro',category:'₹3,999/yr',desc:'Design learning materials, infographics, presentations. Non-negotiable for L&D professionals. Student discount available.',link:'https://canva.com'},
+  {icon:'📁',name:'GitHub',category:'Free',desc:'Host your SQL queries, Power BI reports, documentation. Employers check GitHub. Shows technical credibility.',link:'https://github.com'},
+  {icon:'🔵',name:'Jira (Free Tier)',category:'Free',desc:'Agile project management. Create your own board for personal projects. Practice for Agile/Scrum interviews.',link:'https://www.atlassian.com/software/jira/free'},
+  {icon:'📝',name:'Confluence / Notion',category:'Free Tier',desc:'Document your BA artifacts, project plans, requirements. Employers use both. Building in public = portfolio.',link:'https://notion.so'},
+  {icon:'🎓',name:'Kaggle Notebooks',category:'Free',desc:'Free Jupyter notebooks with GPU. Python, SQL, ML. Run code without any local setup. Perfect for learning.',link:'https://kaggle.com'},
+];
+
+function renderTools(){
+  const c=document.getElementById('toolsGrid');
+  c.innerHTML='';
+  tools.forEach(t=>{
+    const div=document.createElement('div');
+    div.className='yt-card';
+    div.innerHTML=`<div class="yt-icon">${t.icon}</div><div><div class="yt-name">${t.name}</div><div class="yt-sub">${t.category}</div><div class="yt-sub" style="margin-top:0.3rem;">${t.desc}</div><a class="yt-link" href="${t.link}" target="_blank">Access Tool →</a></div>`;
+    c.appendChild(div);
+  });
+}
+
+// ─── 90-DAY PLANNER ───
+const plannerWeeks=[
+  {week:'Month 1 — Week 1–2',focus:'ServiceNow Start',tasks:['Create free account at developer.servicenow.com','Get your Personal Developer Instance (PDI) activated','Complete "ServiceNow Fundamentals" module on Now Learning','Read: What is ITSM? (30-min free guide)']},
+  {week:'Month 1 — Week 3–4',focus:'ServiceNow ITSM + Power BI Kickoff',tasks:['Complete ITSM Foundations on Now Learning (free)','Earn SN Fundamentals micro-cert (free)','Start Microsoft Learn PL-300 path — Module 1: Get started with Power BI','Install Power BI Desktop (free)']},
+  {week:'Month 2 — Week 5–6',focus:'Power BI Acceleration',tasks:['Complete PL-300 Modules 2–4 on Microsoft Learn','Build first Power BI dashboard from your LMS export data','Watch Guy in a Cube: Power BI Beginner series (YouTube, free)','Apply for IIBA membership + ECBA application']},
+  {week:'Month 2 — Week 7–8',focus:'ECBA Prep + Salesforce Start',tasks:['Read BABOK v3 Chapters 4 and 6 (key ECBA topics)','Begin Salesforce Trailhead: Salesforce Platform Basics trail','Set up free Salesforce Developer org','Book PL-300 exam for end of Month 3']},
+  {week:'Month 3 — Week 9–10',focus:'Final PL-300 Prep',tasks:['Complete full PL-300 Microsoft Learn path','Take 3 practice exams (ExamTopics or Whizlabs)','Build 2nd Power BI dashboard for portfolio — Learning Analytics','Complete Pendo Academy certification (free, 5 hrs)']},
+  {week:'Month 3 — Week 11–12',focus:'PL-300 Exam + Next Planning',tasks:['Pass Power BI PL-300 exam 🎯','Publish 3 LinkedIn posts on your learning journey (personal branding)','Complete WalkMe University DAP Fundamentals (free)','Plan Quarter 2: ServiceNow CSA prep vs Salesforce Admin path']},
+];
+
+function renderPlanner(){
+  const c=document.getElementById('plannerGrid');
+  c.innerHTML='';
+  plannerWeeks.forEach(w=>{
+    const div=document.createElement('div');
+    div.className='week-card';
+    div.innerHTML=`<div class="week-label">${w.week}</div><div class="week-focus">${w.focus}</div><ul class="week-tasks">${w.tasks.map(t=>`<li>${t}</li>`).join('')}</ul>`;
+    c.appendChild(div);
+  });
+}
+
+// ─── EXEC RECOMMENDATIONS ───
+const topCerts=[
+  {r:1,t:'Power BI PL-300',d:'Appears in 6/10 target roles. Fastest salary ROI. ₹4,500 exam.',scores:['ROI: 98/100','Demand: 94/100','AI Resist: 85/100']},
+  {r:2,t:'ServiceNow CSA',d:'Core SN credential. Opens ₹20–36 LPA roles. Free prep via Now Learning.',scores:['ROI: 92/100','Demand: 93/100','AI Resist: 82/100']},
+  {r:3,t:'Prosci ADKAR / Change Practitioner',d:'Most AI-resistant human skill. High consulting demand.',scores:['ROI: 88/100','AI Resist: 95/100','Demand: 85/100']},
+  {r:4,t:'ECBA (Business Analysis)',d:'Cheapest BA entry cert. ₹7,000 total. Reframes your existing skills.',scores:['ROI: 94/100','Effort: Low','Demand: 88/100']},
+  {r:5,t:'Salesforce Admin ADM-201',d:'160K+ jobs in India. Free prep via Trailhead. ₹16K exam.',scores:['ROI: 90/100','Demand: 91/100']},
+  {r:6,t:'SN AI Business Process Analyst',d:'Highest salary ceiling on the list. Growing 40% YoY.',scores:['ROI: 95/100','Future: 98/100']},
+  {r:7,t:'SAP SuccessFactors (THR92)',d:'Extends your LMS expertise to enterprise SAP world.',scores:['ROI: 82/100','Demand: 84/100']},
+  {r:8,t:'Scrum PSM-I',d:'$150 exam, no training required, fastest to get.',scores:['ROI: 86/100','Effort: Very Low']},
+  {r:9,t:'Salesforce Business Analyst',d:'Highly leverages your stakeholder + requirements skills.',scores:['ROI: 88/100','Demand: 89/100']},
+  {r:10,t:'PMP',d:'Gold standard PM. Target 2027–2028. Opens consulting.',scores:['ROI: 85/100','Demand: 88/100']},
+];
+
+const topSkills=[
+  {r:1,t:'Power BI + DAX + Data Modeling',d:'Most cross-role skill. Learn before any other data tool.',scores:['Cross-role: 6/10','Salary impact: +₹3–8 LPA']},
+  {r:2,t:'Prompt Engineering for Business',d:'Essential 2026 skill. Deepen with DeepLearning.AI (free).',scores:['AI Leverage: Very High','Timeline: Start today']},
+  {r:3,t:'Business Process Analysis (BPMN)',d:'Your TNA skill + BABOK framing. Core BA deliverable.',scores:['Transferability: 9/10']},
+  {r:4,t:'ServiceNow Platform Literacy',d:'Industry standard for ITSM/transformation. Free to learn.',scores:['Demand: Very High','Cost to learn: ₹0']},
+  {r:5,t:'SQL (Intermediate)',d:'Non-negotiable for any analytics or data role.',scores:['Foundational: Yes','Mode SQL School: Free']},
+  {r:6,t:'Stakeholder Management (Advanced)',d:'You have basics — deepen to facilitation and negotiation.',scores:['AI Resist: Very High','USP: Yes']},
+  {r:7,t:'Change Management (ADKAR)',d:'Human-centric. AI cannot replace this in 2035.',scores:['AI Resist: 95/100']},
+  {r:8,t:'Salesforce Administration',d:'Opens CRM ecosystem. Free prep via Trailhead.',scores:['Job volume: Very High']},
+  {r:9,t:'Digital Adoption Strategy',d:'Combine your LX design with DAP tools.',scores:['Growth: +75% by 2028']},
+  {r:10,t:'Learning Analytics & ROI',d:'Rare profile: L&D + analytics = premium niche.',scores:['USP: Very High','Rarity: High']},
+];
+
+const topProjects=[
+  {r:1,t:'Power BI L&D Analytics Dashboard',d:'Combines PL-300 credential evidence with rare LD+analytics combination.',scores:['Portfolio: Essential','Effort: 2 weekends']},
+  {r:2,t:'ServiceNow ITSM Training Program',d:'Proves SN + LX skills simultaneously. Interview-ready.',scores:['Dual skill proof: Yes']},
+  {r:3,t:'AI-Powered TNA Process',d:'Shows AI fluency + core expertise. Highly differentiated.',scores:['Differentiator: High']},
+  {r:4,t:'Digital Adoption Strategy Doc',d:'Proves Change + DAP + BA skills. Consulting-grade.',scores:['Consulting value: High']},
+  {r:5,t:'Customer Education Academy Design',d:'Direct evidence for CEd Manager roles.',scores:['Role-specific: Yes']},
+  {r:6,t:'Salesforce Onboarding Journey',d:'Proves Salesforce knowledge + LX skills combination.',scores:['SaaS hiring: High']},
+  {r:7,t:'Business Process Documentation',d:'Core CBAP evidence. Required BA artifact.',scores:['CBAP req: Yes']},
+  {r:8,t:'AI Learning Strategy Whitepaper',d:'Thought leadership. LinkedIn visibility. Hiring manager attention.',scores:['Brand building: Very High']},
+  {r:9,t:'Change Readiness Assessment Tool',d:'Power BI + Change Management combination. Rare.',scores:['Consulting: High']},
+  {r:10,t:'Agile Learning Sprint Framework',d:'Shows PM + L&D integration. Ops roles love this.',scores:['PM+LD fusion: Yes']},
+];
+
+const topOpps=[
+  {r:1,t:'Product Enablement Manager — SaaS',d:'Freshworks, Zoho, Razorpay, Postman. ₹18–35 LPA. Fastest transition.',scores:['Timeline: 6 months','Alignment: Very High']},
+  {r:2,t:'Customer Education Lead — SaaS',d:'HubSpot, Zendesk, Salesforce India. Direct skills match.',scores:['Alignment: Very High','Salary: ₹16–30 LPA']},
+  {r:3,t:'Digital Adoption Consultant',d:'WalkMe, Whatfix, Pendo, Big 4 consulting.',scores:['Growth: Very High','Remote: Yes']},
+  {r:4,t:'ServiceNow Business Analyst',d:'TCS, Infosys, IBM, Accenture. ₹20–36 LPA in 18 months.',scores:['Demand: Very High','Cert: CSA']},
+  {r:5,t:'Salesforce Business Analyst',d:'160K+ jobs India. Trailhead free. ADM-201 = entry pass.',scores:['Volume: Very High']},
+  {r:6,t:'AI Business Process Analyst',d:'Fastest growing role 2026. SN AI cert. ₹22–40 LPA.',scores:['Future proof: 9/10']},
+  {r:7,t:'Learning Technology Consultant',d:'LMS vendors, EdTech SaaS, consulting firms.',scores:['Natural fit: Yes']},
+  {r:8,t:'Change Management Consultant',d:'Big 4, IBM, Oracle. ADKAR + your LD background.',scores:['AI Resist: Very High']},
+  {r:9,t:'L&D Analytics Specialist',d:'Rare hybrid. Any analytics-driven HR/L&D org.',scores:['Rarity premium: Yes']},
+  {r:10,t:'Global SaaS Remote Roles',d:'US/EU companies hiring India-based enablement professionals.',scores:['Salary: ₹30–60 LPA in USD']},
+];
+
+function renderExec(){
+  [
+    [topCerts,'topCerts'],
+    [topSkills,'topSkills'],
+    [topProjects,'topProjects'],
+    [topOpps,'topOpps'],
+  ].forEach(([data,id])=>{
+    const c=document.getElementById(id);
+    c.innerHTML='';
+    data.forEach(item=>{
+      const div=document.createElement('div');
+      div.className='rec-item';
+      div.innerHTML=`<div class="rec-rank">${String(item.r).padStart(2,'0')}</div><div class="rec-body"><div class="rec-title">${item.t}</div><div class="rec-desc">${item.d}</div><div class="rec-scores">${item.scores.map(s=>`<span class="rec-score">${s}</span>`).join('')}</div></div>`;
+      c.appendChild(div);
+    });
+  });
+}
+
+// ─── INIT ALL ───
+window.addEventListener('DOMContentLoaded',()=>{
+  renderRoles();
+  renderPhases('snPhases',snPhases);
+  renderPhases('sfPhases',sfPhases);
+  renderPhases('sapPhases',sapPhases);
+  renderPhases('pmPhases',pmPhases);
+  renderPhases('baPhases',baPhases);
+  renderPhases('dataPhases',dataPhases);
+  renderTimeline();
+  renderPortfolio();
+  renderResources();
+  renderYouTube();
+  renderCommunity();
+  renderBooks();
+  renderTools();
+  renderPlanner();
+  renderExec();
+});
+
+// ─── NAV ACTIVE STATE ───
+const sections=['hero','profile','forecast','roles','servicenow','salesforce','sap','pm','ba','data','ai-impact','timeline','portfolio','resources','youtube','community','books','tools','planner','exec'];
+const observer=new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      document.querySelectorAll('.nav-link').forEach((link,i)=>{
+        link.classList.toggle('active',sections[i]===entry.target.id);
+      });
+    }
+  });
+},{threshold:0.2,rootMargin:'-56px 0px 0px 0px'});
+window.addEventListener('load',()=>{
+  sections.forEach(id=>{const el=document.getElementById(id);if(el)observer.observe(el);});
+});
+</script>
+</body>
+</html>
